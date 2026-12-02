@@ -1,0 +1,4026 @@
+{
+  "baseline": {
+    "asOf": "2026-12-02T15:06:05.652Z",
+    "reserveByAddress": {
+      "8WGDQ2V43Hu6aV7SXTb8z6SPTj1qYTAftGNXtPKV6upY": 0.0017114160515684,
+      "AyQjyHS3jTBFPx9h6UcUt9GGUyF4tR35ahnfaWthgQow": 0.0260927169169876,
+      "FdzTKFMB5LmrJaMSLvRqcH5z8z7wA8HTFNazBKtLDZbE": 19.2575,
+      "2zq84suwwJmCN4JRVAPTJAyCQSffm2RaJZsJPJConjPP": 2302.50752463852,
+      "4jbTpVmK1iqgQeRqdg5MKsjg4gQQ6vxqN942XvmVNdrT": 2165.7561,
+      "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr": 582936.8623,
+      "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9": 3601492.6381,
+      "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391": 73043.0565,
+      "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX": 475331.6565,
+      "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": 2671251.3672,
+      "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3": 1456252.9275,
+      "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD": 486593.8187,
+      "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j": 18512.9653,
+      "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU": 74571.4245,
+      "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz": 296361.8081,
+      "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8": 230970.4752,
+      "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777": 201481.6902,
+      "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt": 30269.2604,
+      "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz": 196346.5294,
+      "7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai": 29213.1665,
+      "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers": 74576.9312,
+      "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC": 787891.0154,
+      "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b": 108317.7648,
+      "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi": 9746.5787,
+      "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9": 217361.7442,
+      "5ayUtxMZkWNc4zsFJRKteX8A6UdrzMpcFfUDY5UsGDjm": 1901.6534,
+      "4xhLMdWLPbwpjRhrCxz2XhjGzWMTFtqNzQNLPKYVRahX": 31476.6788,
+      "9heAJ37E1MGBKUmSGXkXrj7N745RjFHB6ND2SeXnNVwC": 34188.9601,
+      "FQe3NWvpFKxs7ZFKWuTAZJLoUkzBZ3EvRh8ERssLroDs": 1484.8318,
+      "HTvjzsfX3yU6BUodCjZ5vZkUrAxMDTrBs3CJaq43ashR": 156314.6967,
+      "CJrwV2TYzEwNsBB6TUY67pJPHnBUqAmia3tLTeSWzHNW": 2166.3689,
+      "2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf": 4092.1907,
+      "HMqPbYC9bodJN2rGDuL7qSSfMBnwpxzK31GKjf24DPcP": 600333.2606,
+      "8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj": 330759.6424,
+      "8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL": 2724.9285,
+      "HYsDcxLLJFjDb5a1uewsG8LPB6PJ6A52fiRN7cK2cGLk": 1753.6022,
+      "5ogNiNC1Qv7cDojsGgJnPUBGDfyW1g8n177FGjpi1UQb": 583761.5653
+    },
+    "sources": [
+      {
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+        "timestamp": "2026-12-02T15:06:04.818Z",
+        "latencyMs": 723,
+        "mode": "LIVE_PUBLIC",
+        "status": "HTTP 200"
+      },
+      {
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=1",
+        "timestamp": "2026-12-02T15:06:04.884Z",
+        "latencyMs": 659,
+        "mode": "LIVE_PUBLIC",
+        "status": "HTTP 200"
+      },
+      {
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools?page=1",
+        "timestamp": "2026-12-02T15:06:04.886Z",
+        "latencyMs": 765,
+        "mode": "LIVE_PUBLIC",
+        "status": "HTTP 200"
+      }
+    ]
+  },
+  "survival": {
+    "asOf": "2026-12-02T15:06:59.761Z",
+    "data": [
+      {
+        "address": "9qtcW89rdB8hmAJYMD3JMJ3uLfykYPWvbMvSTY2AN15t",
+        "name": "UNITY / SOL",
+        "venue": "Meteora",
+        "createdAt": "2026-12-02T15:05:00Z",
+        "reserveUsd": 0.0288,
+        "volume24hUsd": 0.006482346798
+      },
+      {
+        "address": "CAMwg2eks4cfv8VgX6Pdr2D23WDCTrRDTC3CXgniT5Rz",
+        "name": "R.I.P-Buffett / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-12-02T15:04:51Z",
+        "reserveUsd": 11900.1572,
+        "volume24hUsd": 538.1840784214
+      },
+      {
+        "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+        "name": "CLAUDIA / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-10-07T01:44:30Z",
+        "reserveUsd": 583349.7227,
+        "volume24hUsd": 11364872.4224129
+      },
+      {
+        "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+        "name": "TRUMP / USDC",
+        "venue": "Meteora",
+        "createdAt": "2025-01-18T06:53:58Z",
+        "reserveUsd": 3601492.6381,
+        "volume24hUsd": 8317430.4155827
+      },
+      {
+        "address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+        "name": "Warren / BRK.Bx",
+        "venue": "Raydium",
+        "createdAt": "2026-12-01T23:17:45Z",
+        "reserveUsd": 71986.726,
+        "volume24hUsd": 7216040.83326942
+      },
+      {
+        "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+        "name": "STONK / SOL",
+        "venue": "Meteora",
+        "createdAt": "2026-08-12T10:51:40Z",
+        "reserveUsd": 470101.7555,
+        "volume24hUsd": 7027945.06691571
+      },
+      {
+        "address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+        "name": "USELESS / SOL",
+        "venue": "Raydium",
+        "createdAt": "2026-05-01T00:03:14Z",
+        "reserveUsd": 2671251.3672,
+        "volume24hUsd": 1180710.15768456
+      },
+      {
+        "address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+        "name": "CATE / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-07-26T16:32:43Z",
+        "reserveUsd": 1456252.9275,
+        "volume24hUsd": 1831155.09005264
+      },
+      {
+        "address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+        "name": "SI / NVDAx",
+        "venue": "Raydium",
+        "createdAt": "2026-09-21T15:45:01Z",
+        "reserveUsd": 485206.0753,
+        "volume24hUsd": 1272823.74603286
+      },
+      {
+        "address": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+        "name": "BUFFETT / BRK.Bx",
+        "venue": "PumpSwap",
+        "createdAt": "2026-12-01T23:06:18Z",
+        "reserveUsd": 18504.1415,
+        "volume24hUsd": 5918758.20988757
+      },
+      {
+        "address": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+        "name": "Jellykit / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-12-02T07:46:35Z",
+        "reserveUsd": 75512.6517,
+        "volume24hUsd": 3837729.01029016
+      },
+      {
+        "address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+        "name": "mihao / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-10-25T16:43:15Z",
+        "reserveUsd": 296361.8081,
+        "volume24hUsd": 903415.196870087
+      },
+      {
+        "address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+        "name": "JOB / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-10-27T19:13:28Z",
+        "reserveUsd": 230970.4752,
+        "volume24hUsd": 2076726.43839137
+      },
+      {
+        "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+        "name": "Bonk / USDC",
+        "venue": "Meteora",
+        "createdAt": "2026-05-01T01:08:20Z",
+        "reserveUsd": 201481.6902,
+        "volume24hUsd": 2759581.75014986
+      },
+      {
+        "address": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+        "name": "INFINITE / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-11-30T14:04:26Z",
+        "reserveUsd": 30269.2604,
+        "volume24hUsd": 1212872.95464524
+      },
+      {
+        "address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+        "name": "STONK / USDC",
+        "venue": "Orca",
+        "createdAt": "2026-10-04T05:57:40Z",
+        "reserveUsd": 192955.5873,
+        "volume24hUsd": 4427624.75039392
+      },
+      {
+        "address": "7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
+        "name": "DELIA / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-11-30T16:08:00Z",
+        "reserveUsd": 28922.6342,
+        "volume24hUsd": 619493.691909963
+      },
+      {
+        "address": "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
+        "name": "BRK.Bx / SOL",
+        "venue": "Meteora",
+        "createdAt": "2026-09-06T19:13:57Z",
+        "reserveUsd": 74418.6033,
+        "volume24hUsd": 11627923.6897656
+      },
+      {
+        "address": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+        "name": "ANSEM / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-06-16T21:05:48Z",
+        "reserveUsd": 787891.0154,
+        "volume24hUsd": 815430.632520213
+      },
+      {
+        "address": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+        "name": "CatBoy / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-12-02T00:18:02Z",
+        "reserveUsd": 108743.9252,
+        "volume24hUsd": 1807250.70178288
+      },
+      {
+        "address": "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+        "name": "BUFFETTCOIN / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-12-01T23:02:30Z",
+        "reserveUsd": 9746.5787,
+        "volume24hUsd": 4575131.25983441
+      },
+      {
+        "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+        "name": "Bonk / SOL",
+        "venue": "Orca",
+        "createdAt": "2026-05-01T00:00:04Z",
+        "reserveUsd": 217361.7442,
+        "volume24hUsd": 2126606.21096115
+      },
+      {
+        "address": "5ayUtxMZkWNc4zsFJRKteX8A6UdrzMpcFfUDY5UsGDjm",
+        "name": "SICLA / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-12-01T03:42:02Z",
+        "reserveUsd": 1901.6534,
+        "volume24hUsd": 1547768.3083216
+      },
+      {
+        "address": "4xhLMdWLPbwpjRhrCxz2XhjGzWMTFtqNzQNLPKYVRahX",
+        "name": "Chadmas / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-11-30T06:34:25Z",
+        "reserveUsd": 31476.6788,
+        "volume24hUsd": 27225.2426820673
+      },
+      {
+        "address": "9heAJ37E1MGBKUmSGXkXrj7N745RjFHB6ND2SeXnNVwC",
+        "name": "BRK.Bx / SOL",
+        "venue": "Meteora",
+        "createdAt": "2026-12-01T23:30:11Z",
+        "reserveUsd": 34244.1886,
+        "volume24hUsd": 9980843.96225081
+      },
+      {
+        "address": "FQe3NWvpFKxs7ZFKWuTAZJLoUkzBZ3EvRh8ERssLroDs",
+        "name": "AST / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-12-01T18:28:17Z",
+        "reserveUsd": 1482.4126,
+        "volume24hUsd": 195235.840887178
+      },
+      {
+        "address": "HTvjzsfX3yU6BUodCjZ5vZkUrAxMDTrBs3CJaq43ashR",
+        "name": "SOL / USDC",
+        "venue": "Meteora",
+        "createdAt": "2026-05-01T00:00:00Z",
+        "reserveUsd": 156445.2135,
+        "volume24hUsd": 6157493.75651155
+      },
+      {
+        "address": "CJrwV2TYzEwNsBB6TUY67pJPHnBUqAmia3tLTeSWzHNW",
+        "name": "BUFFET / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-12-02T02:58:39Z",
+        "reserveUsd": 2166.3689,
+        "volume24hUsd": 1320043.96960231
+      },
+      {
+        "address": "HMqPbYC9bodJN2rGDuL7qSSfMBnwpxzK31GKjf24DPcP",
+        "name": "ABR / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-11-30T17:54:20Z",
+        "reserveUsd": 600244.1359,
+        "volume24hUsd": 2209292.93152649
+      },
+      {
+        "address": "2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf",
+        "name": "GROKTIMUS / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-11-29T22:22:07Z",
+        "reserveUsd": 4135.9564,
+        "volume24hUsd": 948653.210969534
+      },
+      {
+        "address": "8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj",
+        "name": "SOL / USDC 0.01%",
+        "venue": "Raydium",
+        "createdAt": "2026-05-01T00:00:02Z",
+        "reserveUsd": 330899.5634,
+        "volume24hUsd": 633490.83322224
+      },
+      {
+        "address": "HYsDcxLLJFjDb5a1uewsG8LPB6PJ6A52fiRN7cK2cGLk",
+        "name": "VIDA / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-12-01T05:42:21Z",
+        "reserveUsd": 1753.6022,
+        "volume24hUsd": 619897.514913354
+      },
+      {
+        "address": "8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL",
+        "name": "KarenBench / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-11-28T22:37:04Z",
+        "reserveUsd": 2717.8274,
+        "volume24hUsd": 493530.357592921
+      },
+      {
+        "address": "5ogNiNC1Qv7cDojsGgJnPUBGDfyW1g8n177FGjpi1UQb",
+        "name": "ABR / SOL",
+        "venue": "PumpSwap",
+        "createdAt": "2026-11-29T17:24:56Z",
+        "reserveUsd": 583797.9484,
+        "volume24hUsd": 1265912.20891187
+      }
+    ],
+    "sources": [
+      {
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+        "timestamp": "2026-12-02T15:06:59.734Z",
+        "latencyMs": 798,
+        "mode": "LIVE_PUBLIC",
+        "status": "HTTP 200"
+      },
+      {
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=1",
+        "timestamp": "2026-12-02T15:06:59.717Z",
+        "latencyMs": 680,
+        "mode": "LIVE_PUBLIC",
+        "status": "HTTP 200"
+      },
+      {
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools?page=1",
+        "timestamp": "2026-12-02T15:06:59.761Z",
+        "latencyMs": 721,
+        "mode": "LIVE_PUBLIC",
+        "status": "HTTP 200"
+      }
+    ]
+  },
+  "narratives": {
+    "asOf": "2026-12-02T15:07:00.726Z",
+    "data": [
+      {
+        "name": "AI Agents",
+        "marketCapUsd": 59755382,
+        "volume24hUsd": 6891835,
+        "change24hPct": -1.607589995372316
+      },
+      {
+        "name": "Memecoins",
+        "marketCapUsd": 360141502,
+        "volume24hUsd": 58689768,
+        "change24hPct": 0.40730054104907154
+      },
+      {
+        "name": "DeFi",
+        "marketCapUsd": 1376569453,
+        "volume24hUsd": 84057604,
+        "change24hPct": -0.5026991040154805
+      },
+      {
+        "name": "DePIN",
+        "marketCapUsd": 799003547,
+        "volume24hUsd": 19625880,
+        "change24hPct": -1.0293914114702485
+      },
+      {
+        "name": "RWA / Tokenized Stocks",
+        "marketCapUsd": 300347208,
+        "volume24hUsd": 29460544,
+        "change24hPct": -2.354491757412802
+      }
+    ],
+    "sources": [
+      {
+        "endpoint": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=ai-rig-complex%2Czerebro%2Cgoatseus-maximus%2Cbonk%2Cdogwifcoin%2Cpopcat%2Cjupiter-exchange-solana%2Craydium%2Cjito-governance-token%2Corca%2Chelium%2Chivemapper%2Cnosana%2Crender-token%2Ctesla-xstock%2Cnvidia-xstock%2Csp500-xstock%2Capple-xstock&per_page=100",
+        "timestamp": "2026-12-02T15:07:00.726Z",
+        "latencyMs": 965,
+        "mode": "LIVE_PUBLIC",
+        "status": "HTTP 200"
+      }
+    ]
+  },
+  "treasuries": {
+    "asOf": "2026-12-02T15:07:01.422Z",
+    "data": [
+      {
+        "company": "Forward Industries",
+        "symbol": "FWDI.US",
+        "asset": "SOL",
+        "holdings": 8727694,
+        "entryValueUsd": 0,
+        "marketValueUsd": 629281266.6404663
+      },
+      {
+        "company": "DeFi Development Corp.",
+        "symbol": "DFDV.US",
+        "asset": "SOL",
+        "holdings": 2600948,
+        "entryValueUsd": 0,
+        "marketValueUsd": 187532680.67212117
+      },
+      {
+        "company": "Upexi",
+        "symbol": "UPXI.US",
+        "asset": "SOL",
+        "holdings": 2173204,
+        "entryValueUsd": 325341218,
+        "marketValueUsd": 156691626.19451693
+      },
+      {
+        "company": "Solana Company",
+        "symbol": "HSDT.US",
+        "asset": "SOL",
+        "holdings": 2064717,
+        "entryValueUsd": 455149000,
+        "marketValueUsd": 148869532.89312205
+      },
+      {
+        "company": "Galaxy Digital Holdings Ltd",
+        "symbol": "GLXY.US",
+        "asset": "SOL",
+        "holdings": 760835,
+        "entryValueUsd": 96870000,
+        "marketValueUsd": 54857470.08366691
+      },
+      {
+        "company": "Yueda Digital Holding",
+        "symbol": "YDKG.US",
+        "asset": "SOL",
+        "holdings": 749965,
+        "entryValueUsd": 0,
+        "marketValueUsd": 54073724.988068715
+      },
+      {
+        "company": "SOL Strategies",
+        "symbol": "HODL.CN",
+        "asset": "SOL",
+        "holdings": 533040,
+        "entryValueUsd": 0,
+        "marketValueUsd": 38433071.366850644
+      },
+      {
+        "company": "Phoenix Group PLC",
+        "symbol": "PHX.AD",
+        "asset": "SOL",
+        "holdings": 508074,
+        "entryValueUsd": 0,
+        "marketValueUsd": 36632981.20524027
+      },
+      {
+        "company": "BitGo Holdings",
+        "symbol": "BTGO.US",
+        "asset": "SOL",
+        "holdings": 318375,
+        "entryValueUsd": 34833000,
+        "marketValueUsd": 22955367.507918872
+      },
+      {
+        "company": "DeFi Technologies",
+        "symbol": "DEFI.NE",
+        "asset": "SOL",
+        "holdings": 61000,
+        "entryValueUsd": 0,
+        "marketValueUsd": 4398201.548435182
+      },
+      {
+        "company": "KIDZ AI Inc (formerly Classover Holdings)",
+        "symbol": "KIDZ.US",
+        "asset": "SOL",
+        "holdings": 57793,
+        "entryValueUsd": 8550000,
+        "marketValueUsd": 4166971.509651057
+      },
+      {
+        "company": "WIZE Inc (formerly Mobcast Holdings Inc.)",
+        "symbol": "3664.T",
+        "asset": "SOL",
+        "holdings": 50811.67,
+        "entryValueUsd": 5796190.66,
+        "marketValueUsd": 3663605.994632418
+      },
+      {
+        "company": "SOLAI Limited (formerly BIT Mining)",
+        "symbol": "SLAI.US",
+        "asset": "SOL",
+        "holdings": 44412,
+        "entryValueUsd": 0,
+        "marketValueUsd": 3202179.1339197266
+      },
+      {
+        "company": "Torrent Capital",
+        "symbol": "TORR.V",
+        "asset": "SOL",
+        "holdings": 40039,
+        "entryValueUsd": 6483925.95,
+        "marketValueUsd": 2886878.554062234
+      },
+      {
+        "company": "Neptune Digital Assets",
+        "symbol": "NDA.V",
+        "asset": "SOL",
+        "holdings": 33312,
+        "entryValueUsd": 0,
+        "marketValueUsd": 2401850.6554339803
+      },
+      {
+        "company": "Exodus Movement",
+        "symbol": "EXOD.US",
+        "asset": "SOL",
+        "holdings": 20673,
+        "entryValueUsd": 0,
+        "marketValueUsd": 1490557.714931156
+      },
+      {
+        "company": "DigitalX",
+        "symbol": "DCC.AX",
+        "asset": "SOL",
+        "holdings": 20423,
+        "entryValueUsd": 0,
+        "marketValueUsd": 1472532.2987490448
+      },
+      {
+        "company": "Linekong Interactive Group Co., Ltd",
+        "symbol": "8267.HK",
+        "asset": "SOL",
+        "holdings": 18205,
+        "entryValueUsd": 3003825,
+        "marketValueUsd": 1312610.8063813522
+      },
+      {
+        "company": "The Brooker Group",
+        "symbol": "BTC.BK",
+        "asset": "SOL",
+        "holdings": 14706,
+        "entryValueUsd": 0,
+        "marketValueUsd": 1060327.0814965211
+      },
+      {
+        "company": "DevvStream",
+        "symbol": "DEVS",
+        "asset": "SOL",
+        "holdings": 12127.64,
+        "entryValueUsd": 0,
+        "marketValueUsd": 874423.0332272861
+      },
+      {
+        "company": "Lion Group Holding",
+        "symbol": "LGHL.US",
+        "asset": "SOL",
+        "holdings": 10820,
+        "entryValueUsd": 0,
+        "marketValueUsd": 780140.0123617816
+      },
+      {
+        "company": "Pioneer AI Foundry Inc",
+        "symbol": "JPEG.NE",
+        "asset": "SOL",
+        "holdings": 1321.0700000000002,
+        "entryValueUsd": 0,
+        "marketValueUsd": 95251.34622280765
+      },
+      {
+        "company": "Strategy",
+        "symbol": "MSTR.US",
+        "asset": "BTC",
+        "holdings": 852500,
+        "entryValueUsd": 64299007680,
+        "marketValueUsd": 50685237574.486984
+      },
+      {
+        "company": "Metaplanet",
+        "symbol": "3350.T",
+        "asset": "BTC",
+        "holdings": 44000,
+        "entryValueUsd": 3896249023.48,
+        "marketValueUsd": 2616012261.9090056
+      },
+      {
+        "company": "Twenty One Capital",
+        "symbol": "XXI.US",
+        "asset": "BTC",
+        "holdings": 43514,
+        "entryValueUsd": 0,
+        "marketValueUsd": 2587117217.379738
+      },
+      {
+        "company": "Strive",
+        "symbol": "ASST.US",
+        "asset": "BTC",
+        "holdings": 43452,
+        "entryValueUsd": 3810255144,
+        "marketValueUsd": 2583431018.2834115
+      },
+      {
+        "company": "Bitcoin Standard Treasury Company",
+        "symbol": "CEPO.US",
+        "asset": "BTC",
+        "holdings": 30021,
+        "entryValueUsd": 0,
+        "marketValueUsd": 1784893275.3356876
+      },
+      {
+        "company": "Bullish",
+        "symbol": "BLSH.US",
+        "asset": "BTC",
+        "holdings": 23800,
+        "entryValueUsd": 0,
+        "marketValueUsd": 1415024814.3962348
+      },
+      {
+        "company": "Galaxy Digital Holdings Ltd",
+        "symbol": "GLXY.US",
+        "asset": "BTC",
+        "holdings": 21084,
+        "entryValueUsd": 1307858000,
+        "marketValueUsd": 1253545512.047488
+      },
+      {
+        "company": "MARA Holdings",
+        "symbol": "MARA.US",
+        "asset": "BTC",
+        "holdings": 20415,
+        "entryValueUsd": 0,
+        "marketValueUsd": 1213770234.7016442
+      },
+      {
+        "company": "Space Exploration Technologies Corp.",
+        "symbol": "SPCX",
+        "asset": "BTC",
+        "holdings": 18712,
+        "entryValueUsd": 661000000,
+        "marketValueUsd": 1112518669.200939
+      },
+      {
+        "company": "Coinbase Global",
+        "symbol": "COIN.US",
+        "asset": "BTC",
+        "holdings": 17954,
+        "entryValueUsd": 1258890000,
+        "marketValueUsd": 1067451912.5071429
+      },
+      {
+        "company": "Hut 8 Mining Corp",
+        "symbol": "HUT.US",
+        "asset": "BTC",
+        "holdings": 13696,
+        "entryValueUsd": 0,
+        "marketValueUsd": 814293271.3433123
+      },
+      {
+        "company": "CleanSpark",
+        "symbol": "CLSK.US",
+        "asset": "BTC",
+        "holdings": 13470,
+        "entryValueUsd": 0,
+        "marketValueUsd": 800856481.0889615
+      },
+      {
+        "company": "Tesla",
+        "symbol": "TSLA.US",
+        "asset": "BTC",
+        "holdings": 11509,
+        "entryValueUsd": 386000000,
+        "marketValueUsd": 684265570.9616078
+      },
+      {
+        "company": "Trump Media & Technology Group Corp.",
+        "symbol": "DJT.US",
+        "asset": "BTC",
+        "holdings": 9542.16,
+        "entryValueUsd": 1131024300,
+        "marketValueUsd": 567327444.66131
+      },
+      {
+        "company": "Block",
+        "symbol": "XYZ.US",
+        "asset": "BTC",
+        "holdings": 9237,
+        "entryValueUsd": 0,
+        "marketValueUsd": 549184210.5284883
+      },
+      {
+        "company": "American Bitcoin",
+        "symbol": "ABTC.US",
+        "asset": "BTC",
+        "holdings": 8427,
+        "entryValueUsd": 0,
+        "marketValueUsd": 501025802.97970885
+      },
+      {
+        "company": "GD Culture Group",
+        "symbol": "GDC.US",
+        "asset": "BTC",
+        "holdings": 7500,
+        "entryValueUsd": 841504760,
+        "marketValueUsd": 445911181.0072169
+      },
+      {
+        "company": "Gemini Space Station",
+        "symbol": "GEMI.US",
+        "asset": "BTC",
+        "holdings": 4827,
+        "entryValueUsd": 235186000,
+        "marketValueUsd": 286988436.09624475
+      },
+      {
+        "company": "Silvia (formerly ProCap Financial)",
+        "symbol": "BRR.US",
+        "asset": "BTC",
+        "holdings": 4590,
+        "entryValueUsd": 0,
+        "marketValueUsd": 272897642.7764167
+      },
+      {
+        "company": "Nakamoto Inc (formerly KindlyMD)",
+        "symbol": "NAKA.US",
+        "asset": "BTC",
+        "holdings": 4467,
+        "entryValueUsd": 0,
+        "marketValueUsd": 265584699.40789837
+      },
+      {
+        "company": "Boyaa Interactive International Limited",
+        "symbol": "434.HK",
+        "asset": "BTC",
+        "holdings": 4091,
+        "entryValueUsd": 278654374,
+        "marketValueUsd": 243229685.53340322
+      },
+      {
+        "company": "OranjeBTC",
+        "symbol": "OBTC3.SA",
+        "asset": "BTC",
+        "holdings": 3950,
+        "entryValueUsd": 407708669.3949999,
+        "marketValueUsd": 234846555.33046755
+      },
+      {
+        "company": "BitGo Holdings",
+        "symbol": "BTGO.US",
+        "asset": "BTC",
+        "holdings": 3854,
+        "entryValueUsd": 257424000,
+        "marketValueUsd": 229138892.21357515
+      },
+      {
+        "company": "Bitcoin Group SE",
+        "symbol": "ADE.DE",
+        "asset": "BTC",
+        "holdings": 3605,
+        "entryValueUsd": 0,
+        "marketValueUsd": 214334641.00413558
+      },
+      {
+        "company": "Capital B",
+        "symbol": "ALCPB.PA",
+        "asset": "BTC",
+        "holdings": 3550,
+        "entryValueUsd": 361185280.31,
+        "marketValueUsd": 211064625.67674932
+      },
+      {
+        "company": "Empery Digital",
+        "symbol": "EMPD.US",
+        "asset": "BTC",
+        "holdings": 2914,
+        "entryValueUsd": 0,
+        "marketValueUsd": 173251357.5273373
+      },
+      {
+        "company": "DDC Enterprise Limited",
+        "symbol": "DDC.US",
+        "asset": "BTC",
+        "holdings": 2899,
+        "entryValueUsd": 226713396,
+        "marketValueUsd": 172359535.1653229
+      },
+      {
+        "company": "Ionic Digital",
+        "symbol": "IOND.US",
+        "asset": "BTC",
+        "holdings": 2882,
+        "entryValueUsd": 0,
+        "marketValueUsd": 171348803.15503985
+      },
+      {
+        "company": "The Smarter Web Company PLC",
+        "symbol": "SWC.L",
+        "asset": "BTC",
+        "holdings": 2746.9990872999997,
+        "entryValueUsd": 321114162.6709774,
+        "marketValueUsd": 163322347.63249195
+      },
+      {
+        "company": "DeFi Technologies",
+        "symbol": "DEFI.NE",
+        "asset": "BTC",
+        "holdings": 2596.9563,
+        "entryValueUsd": 0,
+        "marketValueUsd": 154401580.10095096
+      },
+      {
+        "company": "Riot Platforms",
+        "symbol": "RIOT.US",
+        "asset": "BTC",
+        "holdings": 2418,
+        "entryValueUsd": 0,
+        "marketValueUsd": 143761764.7567267
+      },
+      {
+        "company": "Microcloud Hologram",
+        "symbol": "HOLO.US",
+        "asset": "BTC",
+        "holdings": 2353,
+        "entryValueUsd": 197652000,
+        "marketValueUsd": 139897201.1879975
+      },
+      {
+        "company": "BITFUFU",
+        "symbol": "FUFU.US",
+        "asset": "BTC",
+        "holdings": 1830,
+        "entryValueUsd": 0,
+        "marketValueUsd": 108802328.1657609
+      },
+      {
+        "company": "Canaan",
+        "symbol": "CAN.US",
+        "asset": "BTC",
+        "holdings": 1826,
+        "entryValueUsd": 0,
+        "marketValueUsd": 108564508.86922373
+      },
+      {
+        "company": "NEXON Co., Ltd.",
+        "symbol": "3659.T",
+        "asset": "BTC",
+        "holdings": 1717,
+        "entryValueUsd": 99974042,
+        "marketValueUsd": 102083933.03858551
+      },
+      {
+        "company": "Remixpoint",
+        "symbol": "3825.T",
+        "asset": "BTC",
+        "holdings": 1501.2708680499998,
+        "entryValueUsd": 147280200.19,
+        "marketValueUsd": 89257795.437854
+      },
+      {
+        "company": "Cipher Digital Inc (formerly Cipher Mining)",
+        "symbol": "CIFR.US",
+        "asset": "BTC",
+        "holdings": 1500,
+        "entryValueUsd": 0,
+        "marketValueUsd": 89182236.20144337
+      },
+      {
+        "company": "Anap Holdings",
+        "symbol": "3189.T",
+        "asset": "BTC",
+        "holdings": 1431.9716,
+        "entryValueUsd": 134742980.29,
+        "marketValueUsd": 85137619.64330585
+      },
+      {
+        "company": "Treasury",
+        "symbol": "NEDSE.AS",
+        "asset": "BTC",
+        "holdings": 1111,
+        "entryValueUsd": 0,
+        "marketValueUsd": 66054309.61320239
+      },
+      {
+        "company": "Hyperscale Data",
+        "symbol": "GPUS.US",
+        "asset": "BTC",
+        "holdings": 1106.0467,
+        "entryValueUsd": 0,
+        "marketValueUsd": 65759812.03281798
+      },
+      {
+        "company": "H100 Group",
+        "symbol": "H100",
+        "asset": "BTC",
+        "holdings": 1051.0500000000002,
+        "entryValueUsd": 81081366.86,
+        "marketValueUsd": 62489992.90635138
+      },
+      {
+        "company": "ZOOZ",
+        "symbol": "ZOOZ.TA",
+        "asset": "BTC",
+        "holdings": 1036,
+        "entryValueUsd": 120377900,
+        "marketValueUsd": 61595197.803130224
+      },
+      {
+        "company": "Cango",
+        "symbol": "CANG.US",
+        "asset": "BTC",
+        "holdings": 1025.69,
+        "entryValueUsd": 0,
+        "marketValueUsd": 60982218.56630563
+      },
+      {
+        "company": "USBC",
+        "symbol": "USBC.US",
+        "asset": "BTC",
+        "holdings": 1000,
+        "entryValueUsd": 0,
+        "marketValueUsd": 59454824.13429558
+      },
+      {
+        "company": "Apimeds Pharmaceuticals US Inc",
+        "symbol": "APUS.US",
+        "asset": "BTC",
+        "holdings": 1000,
+        "entryValueUsd": 0,
+        "marketValueUsd": 59454824.13429558
+      },
+      {
+        "company": "Nano Labs",
+        "symbol": "NA.US",
+        "asset": "BTC",
+        "holdings": 1000,
+        "entryValueUsd": 0,
+        "marketValueUsd": 59454824.13429558
+      },
+      {
+        "company": "Core Scientific",
+        "symbol": "CORZ.US",
+        "asset": "BTC",
+        "holdings": 848,
+        "entryValueUsd": 0,
+        "marketValueUsd": 50417690.86588265
+      },
+      {
+        "company": "Figma",
+        "symbol": "FIG.US",
+        "asset": "BTC",
+        "holdings": 842.6,
+        "entryValueUsd": 55000000,
+        "marketValueUsd": 50096634.81555746
+      },
+      {
+        "company": "Ming Shing Group",
+        "symbol": "MSW.US",
+        "asset": "BTC",
+        "holdings": 833,
+        "entryValueUsd": 74345315,
+        "marketValueUsd": 49525868.503868215
+      },
+      {
+        "company": "Fold Holdings",
+        "symbol": "FLD.US",
+        "asset": "BTC",
+        "holdings": 827,
+        "entryValueUsd": 0,
+        "marketValueUsd": 49169139.55906244
+      },
+      {
+        "company": "Yueda Digital Holding",
+        "symbol": "YDKG.US",
+        "asset": "BTC",
+        "holdings": 819.07,
+        "entryValueUsd": 0,
+        "marketValueUsd": 48697662.803677484
+      },
+      {
+        "company": "SOS Limited",
+        "symbol": "SOS.US",
+        "asset": "BTC",
+        "holdings": 802.8,
+        "entryValueUsd": 0,
+        "marketValueUsd": 47730332.81501249
+      },
+      {
+        "company": "Convano",
+        "symbol": "6574.T",
+        "asset": "BTC",
+        "holdings": 762.68,
+        "entryValueUsd": 0,
+        "marketValueUsd": 45345005.270744555
+      },
+      {
+        "company": "Bitcoin Treasury Corp",
+        "symbol": "BTCT.V",
+        "asset": "BTC",
+        "holdings": 759.31,
+        "entryValueUsd": 0,
+        "marketValueUsd": 45144642.51341198
+      },
+      {
+        "company": "Aker ASA",
+        "symbol": "AKER.OL",
+        "asset": "BTC",
+        "holdings": 754,
+        "entryValueUsd": 40661712,
+        "marketValueUsd": 44828937.39725887
+      },
+      {
+        "company": "CIMG",
+        "symbol": "CIMG",
+        "asset": "BTC",
+        "holdings": 730,
+        "entryValueUsd": 0,
+        "marketValueUsd": 43402021.61803577
+      },
+      {
+        "company": "Exodus Movement",
+        "symbol": "EXOD.US",
+        "asset": "BTC",
+        "holdings": 656,
+        "entryValueUsd": 0,
+        "marketValueUsd": 39002364.6320979
+      },
+      {
+        "company": "Phoenix Group PLC",
+        "symbol": "PHX.AD",
+        "asset": "BTC",
+        "holdings": 641,
+        "entryValueUsd": 0,
+        "marketValueUsd": 38110542.270083465
+      },
+      {
+        "company": "Méliuz",
+        "symbol": "CASH3.SA",
+        "asset": "BTC",
+        "holdings": 604.69,
+        "entryValueUsd": 62478384.87,
+        "marketValueUsd": 35951737.6057672
+      },
+      {
+        "company": "MercadoLibre",
+        "symbol": "MELI.BA",
+        "asset": "BTC",
+        "holdings": 570.4,
+        "entryValueUsd": 22000000,
+        "marketValueUsd": 33913031.6862022
+      },
+      {
+        "company": "Bitmax Co",
+        "symbol": "377030.KQ",
+        "asset": "BTC",
+        "holdings": 551.2082,
+        "entryValueUsd": 56784205.3375,
+        "marketValueUsd": 32771986.592381626
+      },
+      {
+        "company": "Alliance Resource Partners, L.P.",
+        "symbol": "ARLP.US",
+        "asset": "BTC",
+        "holdings": 541.39,
+        "entryValueUsd": 24496000,
+        "marketValueUsd": 32188247.238066286
+      },
+      {
+        "company": "Samara Asset Group",
+        "symbol": "SRAG.DU",
+        "asset": "BTC",
+        "holdings": 540,
+        "entryValueUsd": 0,
+        "marketValueUsd": 32105605.032519612
+      },
+      {
+        "company": "Figure Technology Solutions",
+        "symbol": "FIGR.US",
+        "asset": "BTC",
+        "holdings": 527,
+        "entryValueUsd": 0,
+        "marketValueUsd": 31332692.31877377
+      },
+      {
+        "company": "Prenetics",
+        "symbol": "PRE.US",
+        "asset": "BTC",
+        "holdings": 510.0341,
+        "entryValueUsd": 54369635.06,
+        "marketValueUsd": 30323987.717993725
+      },
+      {
+        "company": "Next Technology Holding",
+        "symbol": "NXTT.US",
+        "asset": "BTC",
+        "holdings": 500,
+        "entryValueUsd": 0,
+        "marketValueUsd": 29727412.06714779
+      },
+      {
+        "company": "3U Holding AG",
+        "symbol": "UUU.DE",
+        "asset": "BTC",
+        "holdings": 427.1,
+        "entryValueUsd": 0,
+        "marketValueUsd": 25393155.387757644
+      },
+      {
+        "company": "Neptune Digital Assets",
+        "symbol": "NDA.V",
+        "asset": "BTC",
+        "holdings": 417,
+        "entryValueUsd": 0,
+        "marketValueUsd": 24792661.664001256
+      },
+      {
+        "company": "Virtu Financial",
+        "symbol": "VIRT.US",
+        "asset": "BTC",
+        "holdings": 410,
+        "entryValueUsd": 38199275,
+        "marketValueUsd": 24376477.895061187
+      },
+      {
+        "company": "DMG Blockchain Solutions",
+        "symbol": "DMGI.V",
+        "asset": "BTC",
+        "holdings": 398,
+        "entryValueUsd": 0,
+        "marketValueUsd": 23663020.00544964
+      },
+      {
+        "company": "Power Compute (previously LM Funding America)",
+        "symbol": "PWCM.US",
+        "asset": "BTC",
+        "holdings": 356.3,
+        "entryValueUsd": 0,
+        "marketValueUsd": 21183753.839049514
+      },
+      {
+        "company": "Net Holding A.S.",
+        "symbol": "NTHOL.E.IS",
+        "asset": "BTC",
+        "holdings": 352,
+        "entryValueUsd": 0,
+        "marketValueUsd": 20928098.095272046
+      },
+      {
+        "company": "Consensus Mining & Seigniorage",
+        "symbol": "CMSG",
+        "asset": "BTC",
+        "holdings": 346,
+        "entryValueUsd": 16838809,
+        "marketValueUsd": 20571369.15046627
+      },
+      {
+        "company": "Angel Studios Inc",
+        "symbol": "ANGX.US",
+        "asset": "BTC",
+        "holdings": 303.1,
+        "entryValueUsd": 18819028,
+        "marketValueUsd": 18020757.19510499
+      },
+      {
+        "company": "POP Culture Group Co. Ltd. ",
+        "symbol": "CPOP.US",
+        "asset": "BTC",
+        "holdings": 300,
+        "entryValueUsd": 33000000,
+        "marketValueUsd": 17836447.240288675
+      },
+      {
+        "company": "Bitplanet Co",
+        "symbol": "049470.KQ",
+        "asset": "BTC",
+        "holdings": 300,
+        "entryValueUsd": 31618417.5,
+        "marketValueUsd": 17836447.240288675
+      },
+      {
+        "company": "S-Science Company",
+        "symbol": "5721.T",
+        "asset": "BTC",
+        "holdings": 296.2406218,
+        "entryValueUsd": 34000000,
+        "marketValueUsd": 17612934.07055337
+      },
+      {
+        "company": "The9 Limited",
+        "symbol": "NCTY.US",
+        "asset": "BTC",
+        "holdings": 285,
+        "entryValueUsd": 0,
+        "marketValueUsd": 16944624.87827424
+      },
+      {
+        "company": "DigitalX",
+        "symbol": "DCC.AX",
+        "asset": "BTC",
+        "holdings": 284,
+        "entryValueUsd": 0,
+        "marketValueUsd": 16885170.054139946
+      },
+      {
+        "company": "LQWD Technologies Corp.",
+        "symbol": "LQWD.V",
+        "asset": "BTC",
+        "holdings": 267,
+        "entryValueUsd": 20660513,
+        "marketValueUsd": 15874438.04385692
+      },
+      {
+        "company": "Phoenix Digital Assets",
+        "symbol": "PNIX.AQ",
+        "asset": "BTC",
+        "holdings": 247,
+        "entryValueUsd": 0,
+        "marketValueUsd": 14685341.561171008
+      },
+      {
+        "company": "Coinshares International Limited",
+        "symbol": "CS.ST",
+        "asset": "BTC",
+        "holdings": 236,
+        "entryValueUsd": 0,
+        "marketValueUsd": 14031338.495693756
+      },
+      {
+        "company": "WEMADE",
+        "symbol": "112040.KQ",
+        "asset": "BTC",
+        "holdings": 223,
+        "entryValueUsd": 20952857,
+        "marketValueUsd": 13258425.781947915
+      },
+      {
+        "company": "Vanadi Coffee, SA",
+        "symbol": "VANA.MC",
+        "asset": "BTC",
+        "holdings": 213,
+        "entryValueUsd": 21203626.64,
+        "marketValueUsd": 12663877.540604958
+      },
+      {
+        "company": "RUM Group Inc (formerly Rumble)",
+        "symbol": "RUM.US",
+        "asset": "BTC",
+        "holdings": 210.8,
+        "entryValueUsd": 0,
+        "marketValueUsd": 12533076.927509509
+      },
+      {
+        "company": "Parataxis Korea",
+        "symbol": "288330.KQ",
+        "asset": "BTC",
+        "holdings": 200,
+        "entryValueUsd": 0,
+        "marketValueUsd": 11890964.826859117
+      },
+      {
+        "company": "BitMine Immersion",
+        "symbol": "BMNR.US",
+        "asset": "BTC",
+        "holdings": 198,
+        "entryValueUsd": 0,
+        "marketValueUsd": 11772055.178590525
+      },
+      {
+        "company": "Coinsilium",
+        "symbol": "COIN.AQ",
+        "asset": "BTC",
+        "holdings": 182,
+        "entryValueUsd": 19143128,
+        "marketValueUsd": 10820777.992441796
+      },
+      {
+        "company": "Matador Technologies",
+        "symbol": "MATA.V",
+        "asset": "BTC",
+        "holdings": 175,
+        "entryValueUsd": 0,
+        "marketValueUsd": 10404594.223501727
+      },
+      {
+        "company": "Bitcoin Treasury Capital",
+        "symbol": "BTC-B.SE",
+        "asset": "BTC",
+        "holdings": 167.33,
+        "entryValueUsd": 20469804,
+        "marketValueUsd": 9948575.72239168
+      },
+      {
+        "company": "HIVE Digital Technologies",
+        "symbol": "HIVE.US",
+        "asset": "BTC",
+        "holdings": 166,
+        "entryValueUsd": 0,
+        "marketValueUsd": 9869500.806293067
+      },
+      {
+        "company": "The Brooker Group",
+        "symbol": "BTC.BK",
+        "asset": "BTC",
+        "holdings": 164.7,
+        "entryValueUsd": 0,
+        "marketValueUsd": 9792209.534918481
+      },
+      {
+        "company": "FRMO Corp.",
+        "symbol": "FRMO.US",
+        "asset": "BTC",
+        "holdings": 159.1,
+        "entryValueUsd": 3997299,
+        "marketValueUsd": 9459262.519766428
+      },
+      {
+        "company": "B HODL",
+        "symbol": "HODL.AQ",
+        "asset": "BTC",
+        "holdings": 158.211,
+        "entryValueUsd": 17700339.29,
+        "marketValueUsd": 9406407.181111038
+      },
+      {
+        "company": "Genius Group",
+        "symbol": "GNS.US",
+        "asset": "BTC",
+        "holdings": 154,
+        "entryValueUsd": 0,
+        "marketValueUsd": 9156042.916681519
+      },
+      {
+        "company": "Sixty-Six Capital",
+        "symbol": "SIX.CN",
+        "asset": "BTC",
+        "holdings": 148.8,
+        "entryValueUsd": 0,
+        "marketValueUsd": 8846877.831183182
+      },
+      {
+        "company": "K33 AB",
+        "symbol": "K33.ST",
+        "asset": "BTC",
+        "holdings": 141,
+        "entryValueUsd": 16528579.77,
+        "marketValueUsd": 8383130.202935677
+      },
+      {
+        "company": "BTCS S.A.",
+        "symbol": "BTF.WA",
+        "asset": "BTC",
+        "holdings": 137.6719,
+        "entryValueUsd": 15432238,
+        "marketValueUsd": 8185258.602734327
+      },
+      {
+        "company": "Vaultz Capital",
+        "symbol": "V3TC.AQ",
+        "asset": "BTC",
+        "holdings": 135,
+        "entryValueUsd": 10133892,
+        "marketValueUsd": 8026401.258129903
+      },
+      {
+        "company": "Horizon Kinetics Holding Corp",
+        "symbol": "HKHC.US",
+        "asset": "BTC",
+        "holdings": 131,
+        "entryValueUsd": 1702000,
+        "marketValueUsd": 7788581.961592721
+      },
+      {
+        "company": "Neowiz holdings",
+        "symbol": "042420.KQ",
+        "asset": "BTC",
+        "holdings": 123,
+        "entryValueUsd": 7088982,
+        "marketValueUsd": 7312943.368518356
+      },
+      {
+        "company": "DigiPowerX",
+        "symbol": "DGX.V",
+        "asset": "BTC",
+        "holdings": 112,
+        "entryValueUsd": 0,
+        "marketValueUsd": 6658940.303041105
+      },
+      {
+        "company": "Bitcoin Depot (filed for Chapter 11 Bankruptcy)",
+        "symbol": "BTM.US",
+        "asset": "BTC",
+        "holdings": 100,
+        "entryValueUsd": 0,
+        "marketValueUsd": 5945482.413429558
+      },
+      {
+        "company": "BIGG Digital Assets",
+        "symbol": "BIGG.V",
+        "asset": "BTC",
+        "holdings": 100,
+        "entryValueUsd": 0,
+        "marketValueUsd": 5945482.413429558
+      },
+      {
+        "company": "Lion Group Holding",
+        "symbol": "LGHL.US",
+        "asset": "BTC",
+        "holdings": 88.49,
+        "entryValueUsd": 0,
+        "marketValueUsd": 5261157.387643816
+      },
+      {
+        "company": "London Bitcoin Company (formerly Vinanz)",
+        "symbol": "BTC.L",
+        "asset": "BTC",
+        "holdings": 85.97,
+        "entryValueUsd": 8866709,
+        "marketValueUsd": 5111331.230825391
+      },
+      {
+        "company": "Belgravia Hartford Capital",
+        "symbol": "BLGV.CN",
+        "asset": "BTC",
+        "holdings": 83.13,
+        "entryValueUsd": 8723373,
+        "marketValueUsd": 4942479.530283991
+      },
+      {
+        "company": "Gumi Inc",
+        "symbol": "3903.T",
+        "asset": "BTC",
+        "holdings": 80.352,
+        "entryValueUsd": 6891692.4722,
+        "marketValueUsd": 4777314.028838919
+      },
+      {
+        "company": "YUXING",
+        "symbol": "8005.HK",
+        "asset": "BTC",
+        "holdings": 78.2,
+        "entryValueUsd": 6331072,
+        "marketValueUsd": 4649367.247301915
+      },
+      {
+        "company": "RSXYZ PCL",
+        "symbol": "XYZ.BK",
+        "asset": "BTC",
+        "holdings": 74.97,
+        "entryValueUsd": 8443768.08,
+        "marketValueUsd": 4457328.16534814
+      },
+      {
+        "company": "Circle Internet Group",
+        "symbol": "CRCL.US",
+        "asset": "BTC",
+        "holdings": 74,
+        "entryValueUsd": 2228000,
+        "marketValueUsd": 4399656.985937873
+      },
+      {
+        "company": "Bitcoin Well",
+        "symbol": "BTCW.V",
+        "asset": "BTC",
+        "holdings": 68.986,
+        "entryValueUsd": 7799640,
+        "marketValueUsd": 4101550.497728515
+      },
+      {
+        "company": "Stack BTC",
+        "symbol": "KASH.AQ",
+        "asset": "BTC",
+        "holdings": 68.1898,
+        "entryValueUsd": 4635489.92,
+        "marketValueUsd": 4054212.5667527886
+      },
+      {
+        "company": "SBC Medical Group Holdings",
+        "symbol": "SBC.US",
+        "asset": "BTC",
+        "holdings": 66,
+        "entryValueUsd": 0,
+        "marketValueUsd": 3924018.3928635083
+      },
+      {
+        "company": "XCE Connecting Excellence Group",
+        "symbol": "XCE.AQ",
+        "asset": "BTC",
+        "holdings": 62.92474228,
+        "entryValueUsd": 4276219.68,
+        "marketValueUsd": 3741179.4859532733
+      },
+      {
+        "company": "AtaiBeckley Inc (formerly ATAI Life Sciences N.V.)",
+        "symbol": "ATAI.US",
+        "asset": "BTC",
+        "holdings": 58,
+        "entryValueUsd": 5000000,
+        "marketValueUsd": 3448379.7997891437
+      },
+      {
+        "company": "Orion Digital Corp (formerly Mogo)",
+        "symbol": "ORIO.TO",
+        "asset": "BTC",
+        "holdings": 50,
+        "entryValueUsd": 0,
+        "marketValueUsd": 2972741.206714779
+      },
+      {
+        "company": "Datacentrex (formerly Thumzup Media)",
+        "symbol": "DTCX.US",
+        "asset": "BTC",
+        "holdings": 46,
+        "entryValueUsd": 3861519,
+        "marketValueUsd": 2734921.910177597
+      },
+      {
+        "company": "Linekong Interactive Group Co., Ltd",
+        "symbol": "8267.HK",
+        "asset": "BTC",
+        "holdings": 44.2,
+        "entryValueUsd": 1240000.06,
+        "marketValueUsd": 2627903.2267358648
+      },
+      {
+        "company": "Robin Energy",
+        "symbol": "RBNE.US",
+        "asset": "BTC",
+        "holdings": 43.95,
+        "entryValueUsd": 5000000,
+        "marketValueUsd": 2613039.520702291
+      },
+      {
+        "company": "BitStrat Holdings",
+        "symbol": "6113.HK",
+        "asset": "BTC",
+        "holdings": 43.41,
+        "entryValueUsd": 4990000,
+        "marketValueUsd": 2580933.915669771
+      },
+      {
+        "company": "LiveOne",
+        "symbol": "LVO.US",
+        "asset": "BTC",
+        "holdings": 43.15,
+        "entryValueUsd": 5000000,
+        "marketValueUsd": 2565475.661394854
+      },
+      {
+        "company": "WonderFi (acquired by Robinhood)",
+        "symbol": "WNDR.TO",
+        "asset": "BTC",
+        "holdings": 39.8,
+        "entryValueUsd": 0,
+        "marketValueUsd": 2366302.000544964
+      },
+      {
+        "company": "AI Fusion Capital Group",
+        "symbol": "254A.T",
+        "asset": "BTC",
+        "holdings": 37.77449278,
+        "entryValueUsd": 2572959.89,
+        "marketValueUsd": 2245875.824997118
+      },
+      {
+        "company": "ACE Digital",
+        "symbol": "ACED.OL",
+        "asset": "BTC",
+        "holdings": 32.52,
+        "entryValueUsd": 0,
+        "marketValueUsd": 1933470.8808472923
+      },
+      {
+        "company": "aifinyo",
+        "symbol": "EBEN.HM",
+        "asset": "BTC",
+        "holdings": 30.9,
+        "entryValueUsd": 0,
+        "marketValueUsd": 1837154.0657497335
+      },
+      {
+        "company": "AsiaStrategy",
+        "symbol": "SORA.US",
+        "asset": "BTC",
+        "holdings": 30,
+        "entryValueUsd": 0,
+        "marketValueUsd": 1783644.7240288674
+      },
+      {
+        "company": "Moon Inc",
+        "symbol": "1723.HK",
+        "asset": "BTC",
+        "holdings": 29.48,
+        "entryValueUsd": 2588000,
+        "marketValueUsd": 1752728.2154790338
+      },
+      {
+        "company": "Planet Ventures",
+        "symbol": "PXI.CA",
+        "asset": "BTC",
+        "holdings": 28.88613453,
+        "entryValueUsd": 3298657.5,
+        "marketValueUsd": 1717420.048400753
+      },
+      {
+        "company": "Fragbite Group",
+        "symbol": "FRAG.ST",
+        "asset": "BTC",
+        "holdings": 28.88,
+        "entryValueUsd": 3355462.9432,
+        "marketValueUsd": 1717055.3209984563
+      },
+      {
+        "company": "Crypto Blockchain Industries",
+        "symbol": "ALCBI.PA",
+        "asset": "BTC",
+        "holdings": 28.76,
+        "entryValueUsd": 0,
+        "marketValueUsd": 1709920.7421023408
+      },
+      {
+        "company": "DarkHorse Technologies (previously Sphere 3D)",
+        "symbol": "DRK.US",
+        "asset": "BTC",
+        "holdings": 22.7,
+        "entryValueUsd": 0,
+        "marketValueUsd": 1349624.5078485096
+      },
+      {
+        "company": "DevvStream",
+        "symbol": "DEVS",
+        "asset": "BTC",
+        "holdings": 22.229,
+        "entryValueUsd": 0,
+        "marketValueUsd": 1321621.2856812566
+      },
+      {
+        "company": "KR1 plc",
+        "symbol": "KR1.L",
+        "asset": "BTC",
+        "holdings": 21,
+        "entryValueUsd": 0,
+        "marketValueUsd": 1248551.3068202073
+      },
+      {
+        "company": "Murano",
+        "symbol": "MRNO.US",
+        "asset": "BTC",
+        "holdings": 21,
+        "entryValueUsd": 0,
+        "marketValueUsd": 1248551.3068202073
+      },
+      {
+        "company": "Falconedge",
+        "symbol": "EDGE.AQ",
+        "asset": "BTC",
+        "holdings": 20.27868929,
+        "entryValueUsd": 1990297.26,
+        "marketValueUsd": 1205665.9054109734
+      },
+      {
+        "company": "Hamak Strategy",
+        "symbol": "HAMA.L",
+        "asset": "BTC",
+        "holdings": 20,
+        "entryValueUsd": 2355935.4,
+        "marketValueUsd": 1189096.4826859117
+      },
+      {
+        "company": "Norwegian Block Exchange",
+        "symbol": "NBX.OL",
+        "asset": "BTC",
+        "holdings": 19.1,
+        "entryValueUsd": 0,
+        "marketValueUsd": 1135587.1409650457
+      },
+      {
+        "company": "CDT Equity ",
+        "symbol": "CDT.US",
+        "asset": "BTC",
+        "holdings": 17.9090111,
+        "entryValueUsd": 2002506.19,
+        "marketValueUsd": 1064777.1053696475
+      },
+      {
+        "company": "Merchant Bankers Co (MBK)",
+        "symbol": "3121.T",
+        "asset": "BTC",
+        "holdings": 17.6,
+        "entryValueUsd": 1932261,
+        "marketValueUsd": 1046404.9047636022
+      },
+      {
+        "company": "Abits Group",
+        "symbol": "ABTS.US",
+        "asset": "BTC",
+        "holdings": 15.7,
+        "entryValueUsd": 0,
+        "marketValueUsd": 933440.7389084406
+      },
+      {
+        "company": "Value Creation",
+        "symbol": "9238.T",
+        "asset": "BTC",
+        "holdings": 15.15639919,
+        "entryValueUsd": 1553602.55,
+        "marketValueUsd": 901121.04835063
+      },
+      {
+        "company": "iPower",
+        "symbol": "IPW.US",
+        "asset": "BTC",
+        "holdings": 15.1,
+        "entryValueUsd": 1325400,
+        "marketValueUsd": 897767.8444278633
+      },
+      {
+        "company": "Globant",
+        "symbol": "GLOB.US",
+        "asset": "BTC",
+        "holdings": 15,
+        "entryValueUsd": 500000,
+        "marketValueUsd": 891822.3620144337
+      },
+      {
+        "company": "Kontrol Technologies",
+        "symbol": "KNR.NE",
+        "asset": "BTC",
+        "holdings": 14.16406341,
+        "entryValueUsd": 0,
+        "marketValueUsd": 842121.8990685609
+      },
+      {
+        "company": "Digital Commodities Inc",
+        "symbol": "DIGI.CA",
+        "asset": "BTC",
+        "holdings": 13.08,
+        "entryValueUsd": 1690598,
+        "marketValueUsd": 777669.0996765862
+      },
+      {
+        "company": "Locate Technologies",
+        "symbol": "LOC.NZ",
+        "asset": "BTC",
+        "holdings": 12.3,
+        "entryValueUsd": 1446773.36,
+        "marketValueUsd": 731294.3368518356
+      },
+      {
+        "company": "Goobit Group",
+        "symbol": "BTCX.ST",
+        "asset": "BTC",
+        "holdings": 11.6491,
+        "entryValueUsd": 1250000,
+        "marketValueUsd": 692595.1918228227
+      },
+      {
+        "company": "Kitabo",
+        "symbol": "3409.T",
+        "asset": "BTC",
+        "holdings": 11.54,
+        "entryValueUsd": 1239837.22,
+        "marketValueUsd": 686108.670509771
+      },
+      {
+        "company": "NOMAD Power Solutions (formerly LIXTE Biotechnology)",
+        "symbol": "NMAD.US",
+        "asset": "BTC",
+        "holdings": 10.5,
+        "entryValueUsd": 0,
+        "marketValueUsd": 624275.6534101036
+      },
+      {
+        "company": "Walnut Capital Limited",
+        "symbol": "0905.HK",
+        "asset": "BTC",
+        "holdings": 10,
+        "entryValueUsd": 0,
+        "marketValueUsd": 594548.2413429559
+      },
+      {
+        "company": "Blue Star Capital",
+        "symbol": "BLU.L",
+        "asset": "BTC",
+        "holdings": 9.26732,
+        "entryValueUsd": 1075076.49,
+        "marketValueUsd": 550986.8807962401
+      },
+      {
+        "company": "SATO Technologies Corp",
+        "symbol": "SATO.V",
+        "asset": "BTC",
+        "holdings": 9,
+        "entryValueUsd": 0,
+        "marketValueUsd": 535093.4172086603
+      },
+      {
+        "company": "Athena Bitcoin Global",
+        "symbol": "ABIT",
+        "asset": "BTC",
+        "holdings": 9,
+        "entryValueUsd": 0,
+        "marketValueUsd": 535093.4172086603
+      },
+      {
+        "company": "GSTechnologies",
+        "symbol": "GST.L",
+        "asset": "BTC",
+        "holdings": 8.8,
+        "entryValueUsd": 999617.9,
+        "marketValueUsd": 523202.4523818011
+      },
+      {
+        "company": "Jasmine International PCL",
+        "symbol": "JAS.BK",
+        "asset": "BTC",
+        "holdings": 8.66,
+        "entryValueUsd": 0,
+        "marketValueUsd": 514878.77700299973
+      },
+      {
+        "company": "Cathedra Bitcoin (acquired by Sphere 3D Corp)",
+        "symbol": "CBIT.V",
+        "asset": "BTC",
+        "holdings": 7.57,
+        "entryValueUsd": 0,
+        "marketValueUsd": 450073.01869661757
+      },
+      {
+        "company": "Refine Group",
+        "symbol": "REFINE.ST",
+        "asset": "BTC",
+        "holdings": 7.18,
+        "entryValueUsd": 829902.15,
+        "marketValueUsd": 426885.63728424226
+      },
+      {
+        "company": "Where Food Comes From",
+        "symbol": "WFCF.US",
+        "asset": "BTC",
+        "holdings": 7.007874015748,
+        "entryValueUsd": 178000,
+        "marketValueUsd": 416651.91716159706
+      },
+      {
+        "company": "Al Abraaj Restaurants Group",
+        "symbol": "ABRAAJ.BH",
+        "asset": "BTC",
+        "holdings": 7,
+        "entryValueUsd": 684200,
+        "marketValueUsd": 416183.7689400691
+      },
+      {
+        "company": "Autris",
+        "symbol": "AUTR.US",
+        "asset": "BTC",
+        "holdings": 6.98598661,
+        "entryValueUsd": 357321,
+        "marketValueUsd": 415350.6053020938
+      },
+      {
+        "company": "GreenMerc",
+        "symbol": "GMERCB.SE",
+        "asset": "BTC",
+        "holdings": 6.2,
+        "entryValueUsd": 0,
+        "marketValueUsd": 368619.90963263257
+      },
+      {
+        "company": "OneMedNet Corporation",
+        "symbol": "ONMD.US",
+        "asset": "BTC",
+        "holdings": 6,
+        "entryValueUsd": 653000,
+        "marketValueUsd": 356728.9448057735
+      },
+      {
+        "company": "Quantum Solutions",
+        "symbol": "2338.T",
+        "asset": "BTC",
+        "holdings": 5.07,
+        "entryValueUsd": 458358.42,
+        "marketValueUsd": 301435.9583608786
+      },
+      {
+        "company": "Pioneer AI Foundry Inc",
+        "symbol": "JPEG.NE",
+        "asset": "BTC",
+        "holdings": 5.03,
+        "entryValueUsd": 0,
+        "marketValueUsd": 299057.76539550675
+      },
+      {
+        "company": "Tap Global",
+        "symbol": "TAP.L",
+        "asset": "BTC",
+        "holdings": 5,
+        "entryValueUsd": 0,
+        "marketValueUsd": 297274.1206714779
+      },
+      {
+        "company": "Green Minerals AS",
+        "symbol": "GEM.OL",
+        "asset": "BTC",
+        "holdings": 4,
+        "entryValueUsd": 416784.75,
+        "marketValueUsd": 237819.29653718232
+      },
+      {
+        "company": "TeraWulf",
+        "symbol": "WULF.US",
+        "asset": "BTC",
+        "holdings": 4,
+        "entryValueUsd": 0,
+        "marketValueUsd": 237819.29653718232
+      },
+      {
+        "company": "Banxa Holdings (acquired by OSL Group)",
+        "symbol": "BNXA.V",
+        "asset": "BTC",
+        "holdings": 4,
+        "entryValueUsd": 0,
+        "marketValueUsd": 237819.29653718232
+      },
+      {
+        "company": "Bit Digital",
+        "symbol": "BTBT.US",
+        "asset": "BTC",
+        "holdings": 3.9999999999999996,
+        "entryValueUsd": 348410,
+        "marketValueUsd": 237819.2965371823
+      },
+      {
+        "company": "333D",
+        "symbol": "T3D.AX",
+        "asset": "BTC",
+        "holdings": 2.01830401,
+        "entryValueUsd": 241113.99,
+        "marketValueUsd": 119997.90996409355
+      },
+      {
+        "company": "GameStop Corp.",
+        "symbol": "GME.US",
+        "asset": "BTC",
+        "holdings": 1,
+        "entryValueUsd": 0,
+        "marketValueUsd": 59454.82413429558
+      },
+      {
+        "company": "Phunware",
+        "symbol": "PHUN.US",
+        "asset": "BTC",
+        "holdings": 0.82,
+        "entryValueUsd": 0,
+        "marketValueUsd": 48752.955790122374
+      }
+    ],
+    "sources": [
+      {
+        "endpoint": "https://api.coingecko.com/api/v3/companies/public_treasury/solana",
+        "timestamp": "2026-12-02T15:07:00.898Z",
+        "latencyMs": 172,
+        "mode": "LIVE_PUBLIC",
+        "status": "HTTP 200"
+      },
+      {
+        "endpoint": "https://api.coingecko.com/api/v3/companies/public_treasury/bitcoin",
+        "timestamp": "2026-12-02T15:07:01.422Z",
+        "latencyMs": 696,
+        "mode": "LIVE_PUBLIC",
+        "status": "HTTP 200"
+      }
+    ]
+  },
+  "charts": {
+    "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE:day": {
+      "asOf": "2026-12-02T15:07:33.216Z",
+      "data": {
+        "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+        "name": "SOL / USDC",
+        "baseSymbol": "SOL",
+        "quoteSymbol": "USDC",
+        "timeframe": "day",
+        "candles": [
+          {
+            "time": 1791072000,
+            "open": 119.54874982133957,
+            "high": 122.62415695892099,
+            "low": 116.161616161616,
+            "close": 121.38499999999999,
+            "volume": 63994546.53122531
+          },
+          {
+            "time": 1791158400,
+            "open": 121.38499999999999,
+            "high": 122.52663622526599,
+            "low": 118.18181818181799,
+            "close": 120.70922389874576,
+            "volume": 102497880.83250198
+          },
+          {
+            "time": 1791244800,
+            "open": 120.70922389874576,
+            "high": 122.249388753056,
+            "low": 118.82176046176,
+            "close": 120.58559855586117,
+            "volume": 104052917.02679282
+          },
+          {
+            "time": 1791331200,
+            "open": 120.58559855586117,
+            "high": 121.531100478469,
+            "low": 113.36032388663999,
+            "close": 116.14045485660442,
+            "volume": 118313226.82716167
+          },
+          {
+            "time": 1791417600,
+            "open": 116.14045485660442,
+            "high": 117.23052714398099,
+            "low": 105.59121999999999,
+            "close": 109.65642529658254,
+            "volume": 133160037.65258723
+          },
+          {
+            "time": 1791504000,
+            "open": 109.65642529658254,
+            "high": 111.738469257284,
+            "low": 108.286252354049,
+            "close": 109.26648933787052,
+            "volume": 86445088.19732024
+          },
+          {
+            "time": 1791590400,
+            "open": 109.26648933787052,
+            "high": 110.864989891959,
+            "low": 105.52763819095499,
+            "close": 110.17087659102239,
+            "volume": 30547404.00758604
+          },
+          {
+            "time": 1791676800,
+            "open": 110.17087659102239,
+            "high": 113.33333333333299,
+            "low": 108.13594232749699,
+            "close": 111.21327684882564,
+            "volume": 55984308.54039142
+          },
+          {
+            "time": 1791763200,
+            "open": 111.21327684882564,
+            "high": 113.44876462577498,
+            "low": 104.99999999999999,
+            "close": 105.42352889291305,
+            "volume": 112585950.50086787
+          },
+          {
+            "time": 1791849600,
+            "open": 105.42352889291305,
+            "high": 108.990138790223,
+            "low": 101.56630767361099,
+            "close": 106.94814455684288,
+            "volume": 138741323.8057519
+          },
+          {
+            "time": 1791936000,
+            "open": 106.94814455684288,
+            "high": 108.597544915755,
+            "low": 103.06406685236799,
+            "close": 104.19724439698206,
+            "volume": 148637851.2550092
+          },
+          {
+            "time": 1792022400,
+            "open": 104.19724439698206,
+            "high": 107.066381156317,
+            "low": 100.77264706273898,
+            "close": 105.44314425834702,
+            "volume": 188447278.076374
+          },
+          {
+            "time": 1792108800,
+            "open": 105.44314425834702,
+            "high": 107.49341632750799,
+            "low": 102.36987974988,
+            "close": 104.614001597358,
+            "volume": 127986371.60786206
+          },
+          {
+            "time": 1792195200,
+            "open": 104.614001597358,
+            "high": 105.932203389831,
+            "low": 101.129666120103,
+            "close": 103.38590865990699,
+            "volume": 60769035.30606193
+          },
+          {
+            "time": 1792281600,
+            "open": 103.38590865990699,
+            "high": 104.68952509949798,
+            "low": 100.28353604465698,
+            "close": 104.11871967129994,
+            "volume": 94774283.34758273
+          },
+          {
+            "time": 1792368000,
+            "open": 104.11871967129994,
+            "high": 106.12234237753998,
+            "low": 103.030303030303,
+            "close": 105.04982879639589,
+            "volume": 100093410.67314327
+          },
+          {
+            "time": 1792454400,
+            "open": 105.04982879639589,
+            "high": 108.156746123577,
+            "low": 103.16040548598698,
+            "close": 106.67295985812899,
+            "volume": 154765603.43575963
+          },
+          {
+            "time": 1792540800,
+            "open": 106.67295985812899,
+            "high": 110.02178649237499,
+            "low": 104.90307867730898,
+            "close": 106.99895343083276,
+            "volume": 117571594.06484348
+          },
+          {
+            "time": 1792627200,
+            "open": 106.99895343083276,
+            "high": 108.516483516484,
+            "low": 102.27272727272698,
+            "close": 103.32723823298775,
+            "volume": 97224261.19881234
+          },
+          {
+            "time": 1792713600,
+            "open": 103.32723823298775,
+            "high": 105.59662090813099,
+            "low": 101.60427093404,
+            "close": 102.60538270347881,
+            "volume": 101040144.2404229
+          },
+          {
+            "time": 1792800000,
+            "open": 102.60538270347881,
+            "high": 103.14595152140299,
+            "low": 98.3074074949495,
+            "close": 102.28857929019192,
+            "volume": 67220828.18131013
+          },
+          {
+            "time": 1792886400,
+            "open": 102.28857929019192,
+            "high": 102.91676973318299,
+            "low": 100.25076767676799,
+            "close": 100.85683191071499,
+            "volume": 55229821.674258456
+          },
+          {
+            "time": 1792972800,
+            "open": 100.85683191071499,
+            "high": 102.59538030033299,
+            "low": 99.009900990099,
+            "close": 100.78870253143054,
+            "volume": 113688893.37810704
+          },
+          {
+            "time": 1793059200,
+            "open": 100.78870253143054,
+            "high": 101.87163750810599,
+            "low": 98.98674980514419,
+            "close": 101.22831103845232,
+            "volume": 66206198.18636
+          },
+          {
+            "time": 1793145600,
+            "open": 101.22831103845232,
+            "high": 103.823750876986,
+            "low": 100.36094399999999,
+            "close": 102.47383656998198,
+            "volume": 104644107.17318134
+          },
+          {
+            "time": 1793232000,
+            "open": 102.47383656998198,
+            "high": 103.30578512396698,
+            "low": 94.7908202442961,
+            "close": 95.59210443190291,
+            "volume": 147799672.32482755
+          },
+          {
+            "time": 1793318400,
+            "open": 95.59210443190291,
+            "high": 98.4251968503937,
+            "low": 92.1796632259106,
+            "close": 96.01530096843992,
+            "volume": 119393794.54927248
+          },
+          {
+            "time": 1793404800,
+            "open": 96.01530096843992,
+            "high": 97.7517106549365,
+            "low": 94.38775510204079,
+            "close": 95.35844885841173,
+            "volume": 31756954.422354262
+          },
+          {
+            "time": 1793491200,
+            "open": 95.35844885841173,
+            "high": 96.0005386771485,
+            "low": 93.01189696827629,
+            "close": 94.2888156222466,
+            "volume": 32788075.326563768
+          },
+          {
+            "time": 1793577600,
+            "open": 94.2888156222466,
+            "high": 96.6183574879227,
+            "low": 90.65518688344419,
+            "close": 91.74758337097107,
+            "volume": 94158038.37453024
+          },
+          {
+            "time": 1793664000,
+            "open": 91.74758337097107,
+            "high": 94.42870632672329,
+            "low": 91.12709832134288,
+            "close": 92.67720094366379,
+            "volume": 68363098.7695333
+          },
+          {
+            "time": 1793750400,
+            "open": 92.67720094366379,
+            "high": 98.05416035472949,
+            "low": 89.74247,
+            "close": 95.59258789216156,
+            "volume": 148359590.84397495
+          },
+          {
+            "time": 1793836800,
+            "open": 95.59258789216156,
+            "high": 97.31232622798889,
+            "low": 88.3015384874126,
+            "close": 89.05908895334785,
+            "volume": 138006140.71930686
+          },
+          {
+            "time": 1793923200,
+            "open": 89.05908895334785,
+            "high": 91.4211776747684,
+            "low": 88.8531313131313,
+            "close": 89.92481954518254,
+            "volume": 106135399.43799806
+          },
+          {
+            "time": 1794009600,
+            "open": 89.92481954518254,
+            "high": 91.0746812386157,
+            "low": 88.52288999999999,
+            "close": 89.80837763386769,
+            "volume": 20746579.101838104
+          },
+          {
+            "time": 1794096000,
+            "open": 89.80837763386769,
+            "high": 90.09009009009009,
+            "low": 84.985266442431,
+            "close": 86.33794166162596,
+            "volume": 51777715.36318731
+          },
+          {
+            "time": 1794182400,
+            "open": 86.33794166162596,
+            "high": 88.4186072520921,
+            "low": 84.3672456575682,
+            "close": 86.72081401359817,
+            "volume": 88487269.35789277
+          },
+          {
+            "time": 1794268800,
+            "open": 86.72081401359817,
+            "high": 87.46355685131199,
+            "low": 80.70175438596489,
+            "close": 83.28532676503472,
+            "volume": 90932221.31017673
+          },
+          {
+            "time": 1794355200,
+            "open": 83.28532676503472,
+            "high": 85.7666743009114,
+            "low": 82.0086078545713,
+            "close": 83.24213937325469,
+            "volume": 84808433.66613168
+          },
+          {
+            "time": 1794441600,
+            "open": 83.24213937325469,
+            "high": 84.0336134453782,
+            "low": 80.39071729452209,
+            "close": 81.51308504546067,
+            "volume": 77832336.14236733
+          },
+          {
+            "time": 1794528000,
+            "open": 81.51308504546067,
+            "high": 82.3250082252303,
+            "low": 77.0874866384816,
+            "close": 78.01760477906015,
+            "volume": 107334779.98449719
+          },
+          {
+            "time": 1794614400,
+            "open": 78.01760477906015,
+            "high": 78.439769863563,
+            "low": 68.5218309859155,
+            "close": 70.16264579833333,
+            "volume": 109426027.28986716
+          },
+          {
+            "time": 1794700800,
+            "open": 70.16264579833333,
+            "high": 73.25924245860739,
+            "low": 67.17618664521319,
+            "close": 72.64953329826756,
+            "volume": 90554873.7578798
+          },
+          {
+            "time": 1794787200,
+            "open": 72.64953329826756,
+            "high": 72.86910007056309,
+            "low": 69.8755729643885,
+            "close": 71.45780673957455,
+            "volume": 80818770.7584461
+          },
+          {
+            "time": 1794873600,
+            "open": 71.45780673957455,
+            "high": 75.7186168584062,
+            "low": 70.9733618722068,
+            "close": 75.01825819294301,
+            "volume": 99901427.3669758
+          },
+          {
+            "time": 1794960000,
+            "open": 75.01825819294301,
+            "high": 75.60979977859029,
+            "low": 72.0368550572898,
+            "close": 73.72199798289829,
+            "volume": 80361707.4121986
+          },
+          {
+            "time": 1795046400,
+            "open": 73.72199798289829,
+            "high": 75.6463072422234,
+            "low": 71.8884120171674,
+            "close": 73.03733037862568,
+            "volume": 96055853.61827518
+          },
+          {
+            "time": 1795132800,
+            "open": 73.03733037862568,
+            "high": 73.49391135707359,
+            "low": 66.9985916216116,
+            "close": 68.87477778522342,
+            "volume": 122187196.07866967
+          },
+          {
+            "time": 1795219200,
+            "open": 68.87477778522342,
+            "high": 71.0240732075372,
+            "low": 65.047297842036,
+            "close": 69.9594413986261,
+            "volume": 77866051.30932388
+          },
+          {
+            "time": 1795305600,
+            "open": 69.9594413986261,
+            "high": 71.5307582260372,
+            "low": 68.5461580983969,
+            "close": 70.57970199545173,
+            "volume": 60127744.18807301
+          },
+          {
+            "time": 1795392000,
+            "open": 70.57970199545173,
+            "high": 78.7923416789396,
+            "low": 69.7744406157365,
+            "close": 71.85877334049253,
+            "volume": 109492338.56829888
+          },
+          {
+            "time": 1795478400,
+            "open": 71.85877334049253,
+            "high": 72.6345353003842,
+            "low": 68.4657671164418,
+            "close": 69.8777199903741,
+            "volume": 98801680.09762993
+          },
+          {
+            "time": 1795564800,
+            "open": 69.8777199903741,
+            "high": 71.00859897745569,
+            "low": 65.7420746832361,
+            "close": 70.40781999059541,
+            "volume": 102967885.07758999
+          },
+          {
+            "time": 1795651200,
+            "open": 70.40781999059541,
+            "high": 71.82752975760519,
+            "low": 69.85812043923241,
+            "close": 70.73720418443949,
+            "volume": 57786969.326936714
+          },
+          {
+            "time": 1795737600,
+            "open": 70.73720418443949,
+            "high": 73.8585815769486,
+            "low": 70.02682197104029,
+            "close": 71.45325652379924,
+            "volume": 87314467.44147761
+          },
+          {
+            "time": 1795824000,
+            "open": 71.45325652379924,
+            "high": 72.5163161711385,
+            "low": 69.8224852071006,
+            "close": 70.58211453679935,
+            "volume": 42684986.02050276
+          },
+          {
+            "time": 1795910400,
+            "open": 70.58211453679935,
+            "high": 72.8387724846921,
+            "low": 68.95759108148489,
+            "close": 71.24856737174842,
+            "volume": 87403453.90466179
+          },
+          {
+            "time": 1795996800,
+            "open": 71.24856737174842,
+            "high": 72.9054584826294,
+            "low": 69.9523052464229,
+            "close": 72.61761364185986,
+            "volume": 101021756.18593484
+          },
+          {
+            "time": 1796083200,
+            "open": 72.61761364185986,
+            "high": 74.6268656716418,
+            "low": 71.87776358455339,
+            "close": 72.54221871451593,
+            "volume": 77999552.99586374
+          },
+          {
+            "time": 1796169600,
+            "open": 72.54221871451593,
+            "high": 73.62364655218329,
+            "low": 71.6983235677229,
+            "close": 72.16442571351182,
+            "volume": 40893670.528921366
+          }
+        ]
+      },
+      "sources": [
+        {
+          "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+          "timestamp": "2026-12-02T15:07:17.337Z",
+          "latencyMs": 747,
+          "mode": "LIVE_PUBLIC",
+          "status": "HTTP 200"
+        },
+        {
+          "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE/ohlcv/day?aggregate=1&limit=60&currency=usd&token=base",
+          "timestamp": "2026-12-02T15:07:33.216Z",
+          "latencyMs": 717,
+          "mode": "LIVE_PUBLIC",
+          "status": "HTTP 200"
+        }
+      ]
+    },
+    "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE:hour": {
+      "asOf": "2026-12-02T15:07:33.728Z",
+      "data": {
+        "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+        "name": "SOL / USDC",
+        "baseSymbol": "SOL",
+        "quoteSymbol": "USDC",
+        "timeframe": "hour",
+        "candles": [
+          {
+            "time": 1796011200,
+            "open": 72.02786912998883,
+            "high": 72.2247680849889,
+            "low": 71.4749837556855,
+            "close": 71.90623357716231,
+            "volume": 1559804.5938701958
+          },
+          {
+            "time": 1796014800,
+            "open": 71.90623357716231,
+            "high": 72.30815732933739,
+            "low": 71.641451933215,
+            "close": 71.83134542366552,
+            "volume": 1732856.356443877
+          },
+          {
+            "time": 1796018400,
+            "open": 71.83134542366552,
+            "high": 72.0838230519765,
+            "low": 71.439414,
+            "close": 71.7264,
+            "volume": 1490252.4992248619
+          },
+          {
+            "time": 1796022000,
+            "open": 71.7264,
+            "high": 72.2834580045916,
+            "low": 71.37862719962709,
+            "close": 71.60741121866997,
+            "volume": 2209660.9504091507
+          },
+          {
+            "time": 1796025600,
+            "open": 71.60741121866997,
+            "high": 71.88427000023519,
+            "low": 71.2626843691164,
+            "close": 71.48826264762731,
+            "volume": 2330112.7407801193
+          },
+          {
+            "time": 1796029200,
+            "open": 71.48826264762731,
+            "high": 71.66237879481199,
+            "low": 71.1447889846132,
+            "close": 71.32362743043164,
+            "volume": 2732959.0949118594
+          },
+          {
+            "time": 1796032800,
+            "open": 71.32362743043164,
+            "high": 71.7926149493636,
+            "low": 71.09321166666669,
+            "close": 71.58499880563834,
+            "volume": 2346850.0151740094
+          },
+          {
+            "time": 1796036400,
+            "open": 71.58499880563834,
+            "high": 71.71335467912729,
+            "low": 70.79371641174039,
+            "close": 71.06825968075988,
+            "volume": 2282344.6831495916
+          },
+          {
+            "time": 1796040000,
+            "open": 71.06825968075988,
+            "high": 71.70148734338599,
+            "low": 70.62933333333329,
+            "close": 71.52314042137992,
+            "volume": 3494509.702393409
+          },
+          {
+            "time": 1796043600,
+            "open": 71.52314042137992,
+            "high": 71.67676628205929,
+            "low": 70.5589043102562,
+            "close": 70.59839787055826,
+            "volume": 3112912.1304044607
+          },
+          {
+            "time": 1796047200,
+            "open": 70.59839787055826,
+            "high": 71.2873080855796,
+            "low": 70.25584990896189,
+            "close": 70.9561740545424,
+            "volume": 10101264.09629368
+          },
+          {
+            "time": 1796050800,
+            "open": 70.9561740545424,
+            "high": 70.9561740545424,
+            "low": 69.9885013867049,
+            "close": 70.46869528348049,
+            "volume": 6543715.384254994
+          },
+          {
+            "time": 1796054400,
+            "open": 70.46869528348049,
+            "high": 71.22466392468719,
+            "low": 70.45590253333329,
+            "close": 70.78187590286097,
+            "volume": 5623657.48717377
+          },
+          {
+            "time": 1796058000,
+            "open": 70.78187590286097,
+            "high": 71.4995931054024,
+            "low": 70.579265003129,
+            "close": 70.87899791648572,
+            "volume": 3494230.1118301842
+          },
+          {
+            "time": 1796061600,
+            "open": 70.87899791648572,
+            "high": 71.0341193310736,
+            "low": 70.31578947368419,
+            "close": 70.53018019679047,
+            "volume": 2731776.59700932
+          },
+          {
+            "time": 1796065200,
+            "open": 70.53018019679047,
+            "high": 70.6760955832625,
+            "low": 69.9523052464229,
+            "close": 70.1365378159156,
+            "volume": 2682044.264923537
+          },
+          {
+            "time": 1796068800,
+            "open": 70.1365378159156,
+            "high": 70.9006489898208,
+            "low": 69.98662678415599,
+            "close": 70.72299056849583,
+            "volume": 2720978.4272116376
+          },
+          {
+            "time": 1796072400,
+            "open": 70.72299056849583,
+            "high": 71.26725219573399,
+            "low": 70.5266425577327,
+            "close": 71.22900229849164,
+            "volume": 2410327.338748787
+          },
+          {
+            "time": 1796076000,
+            "open": 71.22900229849164,
+            "high": 72.30988051823499,
+            "low": 71.22900229849164,
+            "close": 71.83416756801088,
+            "volume": 5350715.396828294
+          },
+          {
+            "time": 1796079600,
+            "open": 71.83416756801088,
+            "high": 72.9054584826294,
+            "low": 71.7043636363636,
+            "close": 72.61761364185986,
+            "volume": 19898822.92541494
+          },
+          {
+            "time": 1796083200,
+            "open": 72.61761364185986,
+            "high": 72.72912932483479,
+            "low": 71.87776358455339,
+            "close": 72.15619675312922,
+            "volume": 2526677.033000178
+          },
+          {
+            "time": 1796086800,
+            "open": 72.15619675312922,
+            "high": 72.38226626111849,
+            "low": 71.8912785258992,
+            "close": 71.9171550993263,
+            "volume": 2267625.246951311
+          },
+          {
+            "time": 1796090400,
+            "open": 71.9171550993263,
+            "high": 74.02989066215899,
+            "low": 71.89231987331749,
+            "close": 73.61975974361077,
+            "volume": 8042201.258079343
+          },
+          {
+            "time": 1796094000,
+            "open": 73.61975974361077,
+            "high": 74.02717899585339,
+            "low": 73.15112540192929,
+            "close": 73.76942472360614,
+            "volume": 2473380.0894206082
+          },
+          {
+            "time": 1796097600,
+            "open": 73.76942472360614,
+            "high": 73.9104747410797,
+            "low": 73.17073170731709,
+            "close": 73.54027696158197,
+            "volume": 1942822.2481070184
+          },
+          {
+            "time": 1796101200,
+            "open": 73.54027696158197,
+            "high": 73.7296212215698,
+            "low": 72.84482758620689,
+            "close": 73.7092595802198,
+            "volume": 1418868.8073218646
+          },
+          {
+            "time": 1796104800,
+            "open": 73.7092595802198,
+            "high": 73.7092595802198,
+            "low": 72.5663716814159,
+            "close": 73.24138126082829,
+            "volume": 1398181.5085508588
+          },
+          {
+            "time": 1796108400,
+            "open": 73.24138126082829,
+            "high": 73.2646516945496,
+            "low": 72.86250639810979,
+            "close": 73.07615734034658,
+            "volume": 1508988.292304399
+          },
+          {
+            "time": 1796112000,
+            "open": 73.07615734034658,
+            "high": 73.3717710549197,
+            "low": 72.9161421695211,
+            "close": 73.13761176872133,
+            "volume": 2041156.2734773085
+          },
+          {
+            "time": 1796115600,
+            "open": 73.13761176872133,
+            "high": 73.8057565050007,
+            "low": 72.95494327757329,
+            "close": 73.52698397448414,
+            "volume": 2492603.19547354
+          },
+          {
+            "time": 1796119200,
+            "open": 73.52698397448414,
+            "high": 73.7098020523266,
+            "low": 73.24358258490209,
+            "close": 73.5071517441368,
+            "volume": 2607927.071914086
+          },
+          {
+            "time": 1796122800,
+            "open": 73.5071517441368,
+            "high": 74.0095613705531,
+            "low": 73.1563421828909,
+            "close": 73.70800834348421,
+            "volume": 2206373.2397972657
+          },
+          {
+            "time": 1796126400,
+            "open": 73.70800834348421,
+            "high": 74.6268656716418,
+            "low": 73.50939153771259,
+            "close": 74.00353505872037,
+            "volume": 1766691.487083613
+          },
+          {
+            "time": 1796130000,
+            "open": 74.00353505872037,
+            "high": 74.2060865371212,
+            "low": 73.12015891527449,
+            "close": 73.30402006774821,
+            "volume": 2621131.673639797
+          },
+          {
+            "time": 1796133600,
+            "open": 73.30402006774821,
+            "high": 73.7547251945708,
+            "low": 72.5450389751483,
+            "close": 73.58716887567918,
+            "volume": 9658918.55573597
+          },
+          {
+            "time": 1796137200,
+            "open": 73.58716887567918,
+            "high": 73.7698639357874,
+            "low": 72.71809090909089,
+            "close": 73.4830685990691,
+            "volume": 6448058.995659077
+          },
+          {
+            "time": 1796140800,
+            "open": 73.4830685990691,
+            "high": 74.1839762611276,
+            "low": 72.76995305164318,
+            "close": 73.21132467297019,
+            "volume": 4246228.157751771
+          },
+          {
+            "time": 1796144400,
+            "open": 73.21132467297019,
+            "high": 73.5842785391601,
+            "low": 72.99999999999999,
+            "close": 73.24461887262926,
+            "volume": 2217353.188269335
+          },
+          {
+            "time": 1796148000,
+            "open": 73.24461887262926,
+            "high": 73.9502951438179,
+            "low": 72.5388601036269,
+            "close": 73.830802516516,
+            "volume": 3922986.4961026814
+          },
+          {
+            "time": 1796151600,
+            "open": 73.830802516516,
+            "high": 74.51564828614009,
+            "low": 73.2689210950081,
+            "close": 73.48539657180366,
+            "volume": 2039563.26896846
+          },
+          {
+            "time": 1796155200,
+            "open": 73.48539657180366,
+            "high": 73.97309650898829,
+            "low": 73.10704960835508,
+            "close": 73.59590619632928,
+            "volume": 3252737.378996694
+          },
+          {
+            "time": 1796158800,
+            "open": 73.59590619632928,
+            "high": 73.6527804125487,
+            "low": 72.935,
+            "close": 73.15048860820168,
+            "volume": 2476525.8936797893
+          },
+          {
+            "time": 1796162400,
+            "open": 73.15048860820168,
+            "high": 73.32186785707529,
+            "low": 72.0461095100865,
+            "close": 72.4833299140482,
+            "volume": 5159754.985645898
+          },
+          {
+            "time": 1796166000,
+            "open": 72.4833299140482,
+            "high": 72.90730301849639,
+            "low": 72.1283423218632,
+            "close": 72.54221871451593,
+            "volume": 3262798.6499328827
+          },
+          {
+            "time": 1796169600,
+            "open": 72.54221871451593,
+            "high": 72.73860504125089,
+            "low": 72.2090031034699,
+            "close": 72.58847621605729,
+            "volume": 2518422.257650974
+          },
+          {
+            "time": 1796173200,
+            "open": 72.58847621605729,
+            "high": 72.5947305858494,
+            "low": 72.0169451635679,
+            "close": 72.19164784333516,
+            "volume": 2224424.897414472
+          },
+          {
+            "time": 1796176800,
+            "open": 72.19164784333516,
+            "high": 72.72727272727269,
+            "low": 72.00999999999999,
+            "close": 72.52227730645139,
+            "volume": 2679674.7597547956
+          },
+          {
+            "time": 1796180400,
+            "open": 72.52227730645139,
+            "high": 73.20644216691069,
+            "low": 71.8635362173038,
+            "close": 72.41339457135878,
+            "volume": 2680007.7497699177
+          },
+          {
+            "time": 1796184000,
+            "open": 72.41339457135878,
+            "high": 72.9954794194623,
+            "low": 72.03630175836639,
+            "close": 72.77732987047402,
+            "volume": 2646728.7646109858
+          },
+          {
+            "time": 1796187600,
+            "open": 72.77732987047402,
+            "high": 72.9441620798532,
+            "low": 72.24131007094729,
+            "close": 72.43276664884075,
+            "volume": 1974131.0041960133
+          },
+          {
+            "time": 1796191200,
+            "open": 72.43276664884075,
+            "high": 72.6390315441799,
+            "low": 72.1497171717172,
+            "close": 72.37796337102567,
+            "volume": 1545872.685484261
+          },
+          {
+            "time": 1796194800,
+            "open": 72.37796337102567,
+            "high": 72.8484566126416,
+            "low": 71.864406779661,
+            "close": 72.67405155013526,
+            "volume": 1335446.6192259332
+          },
+          {
+            "time": 1796198400,
+            "open": 72.67405155013526,
+            "high": 73.62364655218329,
+            "low": 72.3549488054608,
+            "close": 72.89945487715276,
+            "volume": 5966130.905416009
+          },
+          {
+            "time": 1796202000,
+            "open": 72.89945487715276,
+            "high": 73.0700273301314,
+            "low": 72.0895813974277,
+            "close": 72.25796012512431,
+            "volume": 1792986.4484041755
+          },
+          {
+            "time": 1796205600,
+            "open": 72.25796012512431,
+            "high": 72.66426126602829,
+            "low": 71.9941582887701,
+            "close": 72.15967745203974,
+            "volume": 1472879.0621520616
+          },
+          {
+            "time": 1796209200,
+            "open": 72.15967745203974,
+            "high": 72.6355386717606,
+            "low": 71.9688573210031,
+            "close": 72.43843603442478,
+            "volume": 1713404.9235377526
+          },
+          {
+            "time": 1796212800,
+            "open": 72.43843603442478,
+            "high": 72.7211818155365,
+            "low": 72.15457046744669,
+            "close": 72.41040586652498,
+            "volume": 1542624.3197721068
+          },
+          {
+            "time": 1796216400,
+            "open": 72.41040586652498,
+            "high": 72.5407196548117,
+            "low": 71.8208702999578,
+            "close": 72.4933916862505,
+            "volume": 2396352.088553118
+          },
+          {
+            "time": 1796220000,
+            "open": 72.4933916862505,
+            "high": 72.7051171432129,
+            "low": 71.6983235677229,
+            "close": 72.29840778071426,
+            "volume": 7779365.185559039
+          },
+          {
+            "time": 1796223600,
+            "open": 72.29840778071426,
+            "high": 72.4788344210475,
+            "low": 72.0025882612881,
+            "close": 72.14546055457174,
+            "volume": 678569.6734695614
+          }
+        ]
+      },
+      "sources": [
+        {
+          "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+          "timestamp": "2026-12-02T15:07:17.337Z",
+          "latencyMs": 747,
+          "mode": "LIVE_PUBLIC",
+          "status": "HTTP 200"
+        },
+        {
+          "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE/ohlcv/hour?aggregate=1&limit=60&currency=usd&token=base",
+          "timestamp": "2026-12-02T15:07:33.728Z",
+          "latencyMs": 512,
+          "mode": "LIVE_PUBLIC",
+          "status": "HTTP 200"
+        }
+      ]
+    },
+    "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg:day": {
+      "asOf": "2026-12-02T15:08:05.763Z",
+      "data": {
+        "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+        "name": "JUP / SOL",
+        "baseSymbol": "JUP",
+        "quoteSymbol": "SOL",
+        "timeframe": "day",
+        "candles": [
+          {
+            "time": 1791072000,
+            "open": 0.32697360826319916,
+            "high": 0.33797342593068497,
+            "low": 0.32503728125146086,
+            "close": 0.33512639413984996,
+            "volume": 771377.6823363197
+          },
+          {
+            "time": 1791158400,
+            "open": 0.33512639413984996,
+            "high": 0.35279059972642585,
+            "low": 0.3262050051677061,
+            "close": 0.3488116645434308,
+            "volume": 1830013.0316201223
+          },
+          {
+            "time": 1791244800,
+            "open": 0.3488116645434308,
+            "high": 0.3593947471374319,
+            "low": 0.33858085437701035,
+            "close": 0.3532773608108252,
+            "volume": 1790710.032976279
+          },
+          {
+            "time": 1791331200,
+            "open": 0.3532773608108252,
+            "high": 0.3602247030351929,
+            "low": 0.3120041922551292,
+            "close": 0.3576827101412142,
+            "volume": 2263148.19783898
+          },
+          {
+            "time": 1791417600,
+            "open": 0.3576827101412142,
+            "high": 0.3875916127899547,
+            "low": 0.3264281511259415,
+            "close": 0.336057800441254,
+            "volume": 6425532.38164707
+          },
+          {
+            "time": 1791504000,
+            "open": 0.336057800441254,
+            "high": 0.3872466214967841,
+            "low": 0.33459676730430693,
+            "close": 0.37430528548790587,
+            "volume": 4099874.3660570784
+          },
+          {
+            "time": 1791590400,
+            "open": 0.37430528548790587,
+            "high": 0.3844530183967445,
+            "low": 0.35457613048780234,
+            "close": 0.35831660252493386,
+            "volume": 1771929.4811396496
+          },
+          {
+            "time": 1791676800,
+            "open": 0.35831660252493386,
+            "high": 0.383338565728855,
+            "low": 0.35149078287347546,
+            "close": 0.3639488757370099,
+            "volume": 1659186.2434857017
+          },
+          {
+            "time": 1791763200,
+            "open": 0.3639488757370099,
+            "high": 0.3697310768135292,
+            "low": 0.3292034684144428,
+            "close": 0.33170202716420855,
+            "volume": 1351944.6343721813
+          },
+          {
+            "time": 1791849600,
+            "open": 0.33170202716420855,
+            "high": 0.33893962819470835,
+            "low": 0.319189081850008,
+            "close": 0.3302391773305562,
+            "volume": 1519133.2252707537
+          },
+          {
+            "time": 1791936000,
+            "open": 0.3302391773305562,
+            "high": 0.3375555079452285,
+            "low": 0.31315418430921416,
+            "close": 0.3197523578962452,
+            "volume": 1002879.7846169225
+          },
+          {
+            "time": 1792022400,
+            "open": 0.3197523578962452,
+            "high": 0.32093300843560557,
+            "low": 0.28846622398521793,
+            "close": 0.30834785770342543,
+            "volume": 1905759.1708114347
+          },
+          {
+            "time": 1792108800,
+            "open": 0.30834785770342543,
+            "high": 0.3170824347899251,
+            "low": 0.29589577799181954,
+            "close": 0.30808910246036,
+            "volume": 1376964.5428912067
+          },
+          {
+            "time": 1792195200,
+            "open": 0.30808910246036,
+            "high": 0.30808910246036,
+            "low": 0.2839197907782215,
+            "close": 0.2900488938274432,
+            "volume": 662485.8974195316
+          },
+          {
+            "time": 1792281600,
+            "open": 0.2900488938274432,
+            "high": 0.29430645266488054,
+            "low": 0.2754035071554311,
+            "close": 0.28853685617918934,
+            "volume": 873691.6999218339
+          },
+          {
+            "time": 1792368000,
+            "open": 0.28853685617918934,
+            "high": 0.2986739684288722,
+            "low": 0.28853685617918934,
+            "close": 0.2955219642822449,
+            "volume": 512218.80589318194
+          },
+          {
+            "time": 1792454400,
+            "open": 0.2955219642822449,
+            "high": 0.3254798509948722,
+            "low": 0.2908892566641116,
+            "close": 0.3141748638028475,
+            "volume": 1543840.9053452509
+          },
+          {
+            "time": 1792540800,
+            "open": 0.3141748638028475,
+            "high": 0.34402115034314007,
+            "low": 0.311653707518632,
+            "close": 0.3260764027338159,
+            "volume": 1505427.339178213
+          },
+          {
+            "time": 1792627200,
+            "open": 0.3260764027338159,
+            "high": 0.3330686141409304,
+            "low": 0.30311828532347657,
+            "close": 0.31245507938447853,
+            "volume": 1084515.756130456
+          },
+          {
+            "time": 1792713600,
+            "open": 0.31245507938447853,
+            "high": 0.31657219219288907,
+            "low": 0.2975287670934446,
+            "close": 0.2995088382116356,
+            "volume": 899680.0393214889
+          },
+          {
+            "time": 1792800000,
+            "open": 0.2995088382116356,
+            "high": 0.3032260618401289,
+            "low": 0.27739238198205624,
+            "close": 0.2876975634366398,
+            "volume": 1032487.8960297558
+          },
+          {
+            "time": 1792886400,
+            "open": 0.2876975634366398,
+            "high": 0.28954379876959696,
+            "low": 0.2784442055000392,
+            "close": 0.28371365327461545,
+            "volume": 262637.4280418986
+          },
+          {
+            "time": 1792972800,
+            "open": 0.28371365327461545,
+            "high": 0.28657593374479984,
+            "low": 0.2726455649508564,
+            "close": 0.27841599569827474,
+            "volume": 479570.2398101255
+          },
+          {
+            "time": 1793059200,
+            "open": 0.27841599569827474,
+            "high": 0.28249484932703733,
+            "low": 0.2702632748603633,
+            "close": 0.27787290993644986,
+            "volume": 467722.28846280545
+          },
+          {
+            "time": 1793145600,
+            "open": 0.27787290993644986,
+            "high": 0.28883445979167005,
+            "low": 0.27384769459987834,
+            "close": 0.2844468611077566,
+            "volume": 801586.4160744704
+          },
+          {
+            "time": 1793232000,
+            "open": 0.2844468611077566,
+            "high": 0.28807279139499,
+            "low": 0.2519062169866929,
+            "close": 0.25267633297821507,
+            "volume": 1421202.1283962715
+          },
+          {
+            "time": 1793318400,
+            "open": 0.25267633297821507,
+            "high": 0.26004064131039223,
+            "low": 0.2369616359794475,
+            "close": 0.2576415833193847,
+            "volume": 664352.6859189412
+          },
+          {
+            "time": 1793404800,
+            "open": 0.2576415833193847,
+            "high": 0.2631449895704774,
+            "low": 0.2539943461918631,
+            "close": 0.2586270608053041,
+            "volume": 416332.100571975
+          },
+          {
+            "time": 1793491200,
+            "open": 0.2586270608053041,
+            "high": 0.26520876175260305,
+            "low": 0.25472545427011917,
+            "close": 0.25729808627218076,
+            "volume": 241702.98127566813
+          },
+          {
+            "time": 1793577600,
+            "open": 0.25729808627218076,
+            "high": 0.25878516647834265,
+            "low": 0.24033768357799207,
+            "close": 0.24052544334887427,
+            "volume": 425766.55029101763
+          },
+          {
+            "time": 1793664000,
+            "open": 0.24052544334887427,
+            "high": 0.25206079294167755,
+            "low": 0.23931783752031507,
+            "close": 0.24887475868765274,
+            "volume": 302487.8385835505
+          },
+          {
+            "time": 1793750400,
+            "open": 0.24887475868765274,
+            "high": 0.2673112516344323,
+            "low": 0.23789784427556732,
+            "close": 0.26041881576469283,
+            "volume": 1150541.9111681893
+          },
+          {
+            "time": 1793836800,
+            "open": 0.26041881576469283,
+            "high": 0.2677310559782018,
+            "low": 0.2336479367679126,
+            "close": 0.23919141573283184,
+            "volume": 676004.238427012
+          },
+          {
+            "time": 1793923200,
+            "open": 0.23919141573283184,
+            "high": 0.252346428863265,
+            "low": 0.23919141573283184,
+            "close": 0.24262931226861473,
+            "volume": 564571.5868615401
+          },
+          {
+            "time": 1794009600,
+            "open": 0.24262931226861473,
+            "high": 0.2453176458789587,
+            "low": 0.23827799944617672,
+            "close": 0.2406824257009342,
+            "volume": 199438.25992445968
+          },
+          {
+            "time": 1794096000,
+            "open": 0.2406824257009342,
+            "high": 0.24321117576506515,
+            "low": 0.2258090296919583,
+            "close": 0.231839485290889,
+            "volume": 178320.75692258534
+          },
+          {
+            "time": 1794182400,
+            "open": 0.231839485290889,
+            "high": 0.2575156252772735,
+            "low": 0.22802560463746172,
+            "close": 0.25142831296642887,
+            "volume": 1544290.3673648667
+          },
+          {
+            "time": 1794268800,
+            "open": 0.25142831296642887,
+            "high": 0.25955248027436695,
+            "low": 0.24862438345822355,
+            "close": 0.25287897094305384,
+            "volume": 1703320.6353150601
+          },
+          {
+            "time": 1794355200,
+            "open": 0.25287897094305384,
+            "high": 0.2679427594008345,
+            "low": 0.25068940884911456,
+            "close": 0.2527917024726907,
+            "volume": 1631375.6849875893
+          },
+          {
+            "time": 1794441600,
+            "open": 0.2527917024726907,
+            "high": 0.2686276387453991,
+            "low": 0.2517364605310507,
+            "close": 0.26540882186379344,
+            "volume": 1372204.0338752363
+          },
+          {
+            "time": 1794528000,
+            "open": 0.26540882186379344,
+            "high": 0.27043979828043807,
+            "low": 0.24958089150844184,
+            "close": 0.26492632944096217,
+            "volume": 1988542.0566217452
+          },
+          {
+            "time": 1794614400,
+            "open": 0.26492632944096217,
+            "high": 0.2672263259887017,
+            "low": 0.23606555440176177,
+            "close": 0.2494076507088902,
+            "volume": 2103399.215850634
+          },
+          {
+            "time": 1794700800,
+            "open": 0.2494076507088902,
+            "high": 0.27013717625726463,
+            "low": 0.2467679589164261,
+            "close": 0.266897513064454,
+            "volume": 1502347.2938562275
+          },
+          {
+            "time": 1794787200,
+            "open": 0.266897513064454,
+            "high": 0.26922133279452226,
+            "low": 0.24028562240862109,
+            "close": 0.24028562240862109,
+            "volume": 1334114.8445336723
+          },
+          {
+            "time": 1794873600,
+            "open": 0.24028562240862109,
+            "high": 0.26537070368293436,
+            "low": 0.2395709712428706,
+            "close": 0.26210374088592114,
+            "volume": 1472820.9469870916
+          },
+          {
+            "time": 1794960000,
+            "open": 0.26210374088592114,
+            "high": 0.2651282528490999,
+            "low": 0.24096892083638716,
+            "close": 0.2612637641716974,
+            "volume": 1137903.7072875192
+          },
+          {
+            "time": 1795046400,
+            "open": 0.2612637641716974,
+            "high": 0.27492960662843063,
+            "low": 0.2466312584461912,
+            "close": 0.2494410511990985,
+            "volume": 1503857.7814190974
+          },
+          {
+            "time": 1795132800,
+            "open": 0.2494410511990985,
+            "high": 0.25214340344568087,
+            "low": 0.21925622041801693,
+            "close": 0.2276404205720171,
+            "volume": 2764938.3054118594
+          },
+          {
+            "time": 1795219200,
+            "open": 0.2276404205720171,
+            "high": 0.23029330530620798,
+            "low": 0.2065793663080606,
+            "close": 0.21733464809217212,
+            "volume": 1333855.8932893677
+          },
+          {
+            "time": 1795305600,
+            "open": 0.21733464809217212,
+            "high": 0.22690185535309174,
+            "low": 0.2145012424770325,
+            "close": 0.22449112824301784,
+            "volume": 1300498.1980620753
+          },
+          {
+            "time": 1795392000,
+            "open": 0.22449112824301784,
+            "high": 0.25237223345807147,
+            "low": 0.22177168533560632,
+            "close": 0.2367001408008656,
+            "volume": 2878698.7492132713
+          },
+          {
+            "time": 1795478400,
+            "open": 0.2367001408008656,
+            "high": 0.2437165179733377,
+            "low": 0.21973674012683495,
+            "close": 0.22185403762858183,
+            "volume": 1324556.8927924323
+          },
+          {
+            "time": 1795564800,
+            "open": 0.22185403762858183,
+            "high": 0.23159630473576256,
+            "low": 0.21093554569413003,
+            "close": 0.22702590318809082,
+            "volume": 1245214.8996696325
+          },
+          {
+            "time": 1795651200,
+            "open": 0.22702590318809082,
+            "high": 0.24124561597941935,
+            "low": 0.22702590318809082,
+            "close": 0.236839277677611,
+            "volume": 1875389.5416721087
+          },
+          {
+            "time": 1795737600,
+            "open": 0.236839277677611,
+            "high": 0.2541809188929491,
+            "low": 0.236839277677611,
+            "close": 0.24764408073208055,
+            "volume": 1127614.5638746321
+          },
+          {
+            "time": 1795824000,
+            "open": 0.24764408073208055,
+            "high": 0.25053754144247997,
+            "low": 0.23351886674187813,
+            "close": 0.237953036149279,
+            "volume": 662432.7867421275
+          },
+          {
+            "time": 1795910400,
+            "open": 0.237953036149279,
+            "high": 0.2537473569794658,
+            "low": 0.2308193457538839,
+            "close": 0.24938478270487846,
+            "volume": 887881.2796245312
+          },
+          {
+            "time": 1795996800,
+            "open": 0.24938478270487846,
+            "high": 0.2508021829726285,
+            "low": 0.23436937321811568,
+            "close": 0.24858082562243294,
+            "volume": 1027684.6538682387
+          },
+          {
+            "time": 1796083200,
+            "open": 0.24858082562243294,
+            "high": 0.2518934930544759,
+            "low": 0.23714173253664667,
+            "close": 0.2390745679883904,
+            "volume": 1337996.1396432882
+          },
+          {
+            "time": 1796169600,
+            "open": 0.2390745679883904,
+            "high": 0.24579894885379205,
+            "low": 0.2368229793477203,
+            "close": 0.24204635294799753,
+            "volume": 531307.0627323188
+          }
+        ]
+      },
+      "sources": [
+        {
+          "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+          "timestamp": "2026-12-02T15:07:49.748Z",
+          "latencyMs": 866,
+          "mode": "LIVE_PUBLIC",
+          "status": "HTTP 200"
+        },
+        {
+          "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg/ohlcv/day?aggregate=1&limit=60&currency=usd&token=base",
+          "timestamp": "2026-12-02T15:08:05.763Z",
+          "latencyMs": 863,
+          "mode": "LIVE_PUBLIC",
+          "status": "HTTP 200"
+        }
+      ]
+    },
+    "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg:hour": {
+      "asOf": "2026-12-02T15:08:06.451Z",
+      "data": {
+        "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+        "name": "JUP / SOL",
+        "baseSymbol": "JUP",
+        "quoteSymbol": "SOL",
+        "timeframe": "hour",
+        "candles": [
+          {
+            "time": 1796007600,
+            "open": 0.2499907224336146,
+            "high": 0.2503468136635351,
+            "low": 0.2474672121024921,
+            "close": 0.24826545837626396,
+            "volume": 46043.70048465623
+          },
+          {
+            "time": 1796011200,
+            "open": 0.24826545837626396,
+            "high": 0.24826545837626396,
+            "low": 0.24656762339812835,
+            "close": 0.24656762339812835,
+            "volume": 23631.61920503887
+          },
+          {
+            "time": 1796014800,
+            "open": 0.24656762339812835,
+            "high": 0.24767877186020892,
+            "low": 0.24656762339812835,
+            "close": 0.2474327884081461,
+            "volume": 23214.25988934869
+          },
+          {
+            "time": 1796018400,
+            "open": 0.2474327884081461,
+            "high": 0.24985155402285866,
+            "low": 0.24529722916115596,
+            "close": 0.24804251707500743,
+            "volume": 81112.54189984899
+          },
+          {
+            "time": 1796025600,
+            "open": 0.24804251707500743,
+            "high": 0.24804251707500743,
+            "low": 0.2458878217934875,
+            "close": 0.24601781396164482,
+            "volume": 23588.421391384094
+          },
+          {
+            "time": 1796029200,
+            "open": 0.24601781396164482,
+            "high": 0.24601781396164482,
+            "low": 0.24358052011112682,
+            "close": 0.24358238498451382,
+            "volume": 23471.83139235375
+          },
+          {
+            "time": 1796032800,
+            "open": 0.24358238498451382,
+            "high": 0.24358238498451382,
+            "low": 0.2427638403178635,
+            "close": 0.24344871129374035,
+            "volume": 24.99780633414858
+          },
+          {
+            "time": 1796036400,
+            "open": 0.24344871129374035,
+            "high": 0.24476685311744192,
+            "low": 0.24210985199325,
+            "close": 0.24283802687940084,
+            "volume": 19300.319904510125
+          },
+          {
+            "time": 1796040000,
+            "open": 0.24283802687940084,
+            "high": 0.24370630620633876,
+            "low": 0.23968023818072978,
+            "close": 0.2400072040349344,
+            "volume": 47185.59499467561
+          },
+          {
+            "time": 1796043600,
+            "open": 0.2400072040349344,
+            "high": 0.2403427961382971,
+            "low": 0.2356693285734661,
+            "close": 0.2377847802844773,
+            "volume": 51318.32816402812
+          },
+          {
+            "time": 1796047200,
+            "open": 0.2377847802844773,
+            "high": 0.23978709770978626,
+            "low": 0.23436937321811568,
+            "close": 0.23951248127922276,
+            "volume": 42174.49588294892
+          },
+          {
+            "time": 1796050800,
+            "open": 0.23951248127922276,
+            "high": 0.24172376862119463,
+            "low": 0.23658350492555846,
+            "close": 0.23985477147031803,
+            "volume": 53471.18186769722
+          },
+          {
+            "time": 1796054400,
+            "open": 0.23985477147031803,
+            "high": 0.2449806271006979,
+            "low": 0.23880305521555786,
+            "close": 0.24163234981547438,
+            "volume": 115062.23018598215
+          },
+          {
+            "time": 1796058000,
+            "open": 0.24163234981547438,
+            "high": 0.24643471878428955,
+            "low": 0.24163234981547438,
+            "close": 0.24360295362702283,
+            "volume": 48070.90162840667
+          },
+          {
+            "time": 1796061600,
+            "open": 0.24360295362702283,
+            "high": 0.24584996314859123,
+            "low": 0.24165503263396484,
+            "close": 0.24322384948982245,
+            "volume": 24237.251274666734
+          },
+          {
+            "time": 1796065200,
+            "open": 0.24322384948982245,
+            "high": 0.2447866998954098,
+            "low": 0.24283259846778668,
+            "close": 0.24297519491566053,
+            "volume": 5850.997474628888
+          },
+          {
+            "time": 1796068800,
+            "open": 0.24297519491566053,
+            "high": 0.24353671183231385,
+            "low": 0.2415403814904504,
+            "close": 0.24353671183231385,
+            "volume": 59593.71309327183
+          },
+          {
+            "time": 1796072400,
+            "open": 0.24353671183231385,
+            "high": 0.24401889029605234,
+            "low": 0.24282087162858257,
+            "close": 0.24282087162858257,
+            "volume": 23496.601671998047
+          },
+          {
+            "time": 1796076000,
+            "open": 0.24282087162858257,
+            "high": 0.24913279407099895,
+            "low": 0.24282087162858257,
+            "close": 0.248247432197441,
+            "volume": 71142.7970389931
+          },
+          {
+            "time": 1796079600,
+            "open": 0.248247432197441,
+            "high": 0.2508021829726285,
+            "low": 0.24778880789342692,
+            "close": 0.24858082562243294,
+            "volume": 24173.153070812397
+          },
+          {
+            "time": 1796083200,
+            "open": 0.24858082562243294,
+            "high": 0.24858082562243294,
+            "low": 0.2438290087293513,
+            "close": 0.2447774975086472,
+            "volume": 33407.5946425057
+          },
+          {
+            "time": 1796086800,
+            "open": 0.2447774975086472,
+            "high": 0.2452364467214615,
+            "low": 0.2418365236437825,
+            "close": 0.24257478919971381,
+            "volume": 66467.8482723185
+          },
+          {
+            "time": 1796090400,
+            "open": 0.24257478919971381,
+            "high": 0.24928385094259914,
+            "low": 0.24173681243774628,
+            "close": 0.24486353822103912,
+            "volume": 146877.59765525756
+          },
+          {
+            "time": 1796094000,
+            "open": 0.24486353822103912,
+            "high": 0.2508227313265965,
+            "low": 0.24486353822103912,
+            "close": 0.2498701824151462,
+            "volume": 121054.99428349757
+          },
+          {
+            "time": 1796097600,
+            "open": 0.2498701824151462,
+            "high": 0.2504654876960721,
+            "low": 0.24643434632825947,
+            "close": 0.248536000621738,
+            "volume": 1570.4468580117523
+          },
+          {
+            "time": 1796101200,
+            "open": 0.248536000621738,
+            "high": 0.24925273094901929,
+            "low": 0.24417812546328965,
+            "close": 0.24448342240149645,
+            "volume": 51043.40121918242
+          },
+          {
+            "time": 1796104800,
+            "open": 0.24448342240149645,
+            "high": 0.24448342240149645,
+            "low": 0.24092282979085528,
+            "close": 0.24332201773124223,
+            "volume": 36186.32881065951
+          },
+          {
+            "time": 1796108400,
+            "open": 0.24332201773124223,
+            "high": 0.24432071274322983,
+            "low": 0.241120876725292,
+            "close": 0.24221687559967617,
+            "volume": 43012.3617905891
+          },
+          {
+            "time": 1796112000,
+            "open": 0.24221687559967617,
+            "high": 0.24639881399558103,
+            "low": 0.24142710957902871,
+            "close": 0.24639881399558103,
+            "volume": 61030.875874895624
+          },
+          {
+            "time": 1796115600,
+            "open": 0.24639881399558103,
+            "high": 0.2503894466769924,
+            "low": 0.24639881399558103,
+            "close": 0.2488800887311456,
+            "volume": 48445.59149729095
+          },
+          {
+            "time": 1796119200,
+            "open": 0.2488800887311456,
+            "high": 0.25068588148093573,
+            "low": 0.2459968628489607,
+            "close": 0.24949346174397932,
+            "volume": 24995.326650602154
+          },
+          {
+            "time": 1796122800,
+            "open": 0.24949346174397932,
+            "high": 0.2518934930544759,
+            "low": 0.24700929078507397,
+            "close": 0.24995732598191278,
+            "volume": 52555.56934012626
+          },
+          {
+            "time": 1796126400,
+            "open": 0.24995732598191278,
+            "high": 0.25017145998090123,
+            "low": 0.24743029410041126,
+            "close": 0.24815284540253568,
+            "volume": 26254.732079642683
+          },
+          {
+            "time": 1796130000,
+            "open": 0.24815284540253568,
+            "high": 0.24815284540253568,
+            "low": 0.24425728950356643,
+            "close": 0.24534579007258006,
+            "volume": 75054.33937753261
+          },
+          {
+            "time": 1796133600,
+            "open": 0.24534579007258006,
+            "high": 0.24534579007258006,
+            "low": 0.2419491556106171,
+            "close": 0.2419491556106171,
+            "volume": 24832.129648800063
+          },
+          {
+            "time": 1796137200,
+            "open": 0.2419491556106171,
+            "high": 0.24951892984790608,
+            "low": 0.2419491556106171,
+            "close": 0.2483153466771867,
+            "volume": 92983.95970566556
+          },
+          {
+            "time": 1796140800,
+            "open": 0.2483153466771867,
+            "high": 0.25112420233286936,
+            "low": 0.24595506615903676,
+            "close": 0.24694869379621462,
+            "volume": 67094.65546319982
+          },
+          {
+            "time": 1796144400,
+            "open": 0.24694869379621462,
+            "high": 0.24807819495315495,
+            "low": 0.24533085000594304,
+            "close": 0.24608483602917636,
+            "volume": 52191.96451136563
+          },
+          {
+            "time": 1796148000,
+            "open": 0.24608483602917636,
+            "high": 0.2502514062707007,
+            "low": 0.24608483602917636,
+            "close": 0.24945695447830593,
+            "volume": 114933.54902396159
+          },
+          {
+            "time": 1796151600,
+            "open": 0.24945695447830593,
+            "high": 0.25065046127429597,
+            "low": 0.24691317929150067,
+            "close": 0.24788271430763972,
+            "volume": 60830.71020893066
+          },
+          {
+            "time": 1796155200,
+            "open": 0.24788271430763972,
+            "high": 0.24852735415250965,
+            "low": 0.24456413754400058,
+            "close": 0.24544427894764054,
+            "volume": 33590.841653952586
+          },
+          {
+            "time": 1796158800,
+            "open": 0.24544427894764054,
+            "high": 0.24544427894764054,
+            "low": 0.24144642679381262,
+            "close": 0.24220084167295264,
+            "volume": 25008.831151878996
+          },
+          {
+            "time": 1796162400,
+            "open": 0.24220084167295264,
+            "high": 0.24220084167295264,
+            "low": 0.238831561457177,
+            "close": 0.24074160377606174,
+            "volume": 1465.408522492272
+          },
+          {
+            "time": 1796166000,
+            "open": 0.24074160377606174,
+            "high": 0.24074160377606174,
+            "low": 0.23714173253664667,
+            "close": 0.2390745679883904,
+            "volume": 77107.08140092867
+          },
+          {
+            "time": 1796169600,
+            "open": 0.2390745679883904,
+            "high": 0.2396958901070615,
+            "low": 0.23701215945396467,
+            "close": 0.23750059821115385,
+            "volume": 283.09094151268323
+          },
+          {
+            "time": 1796173200,
+            "open": 0.23750059821115385,
+            "high": 0.23979434033694788,
+            "low": 0.23750059821115385,
+            "close": 0.2394248154953861,
+            "volume": 25771.10858122049
+          },
+          {
+            "time": 1796176800,
+            "open": 0.2394248154953861,
+            "high": 0.24087859080895174,
+            "low": 0.2368229793477203,
+            "close": 0.23774365827444136,
+            "volume": 27303.74728096474
+          },
+          {
+            "time": 1796180400,
+            "open": 0.23774365827444136,
+            "high": 0.23827855890790925,
+            "low": 0.2375162699081058,
+            "close": 0.23826319366946802,
+            "volume": 717.7533466115076
+          },
+          {
+            "time": 1796184000,
+            "open": 0.23826319366946802,
+            "high": 0.24208647831274552,
+            "low": 0.23826319366946802,
+            "close": 0.24208647831274552,
+            "volume": 26540.45277008731
+          },
+          {
+            "time": 1796187600,
+            "open": 0.24208647831274552,
+            "high": 0.2427349229679629,
+            "low": 0.24021197577857129,
+            "close": 0.24069869416567116,
+            "volume": 25656.95559516922
+          },
+          {
+            "time": 1796191200,
+            "open": 0.24069869416567116,
+            "high": 0.2416224918924679,
+            "low": 0.23921339854782156,
+            "close": 0.2416224918924679,
+            "volume": 49503.42598462952
+          },
+          {
+            "time": 1796194800,
+            "open": 0.2416224918924679,
+            "high": 0.24195184229641073,
+            "low": 0.23997865257838258,
+            "close": 0.24195184229641073,
+            "volume": 24768.501039572093
+          },
+          {
+            "time": 1796198400,
+            "open": 0.24195184229641073,
+            "high": 0.24579894885379205,
+            "low": 0.2414644718244326,
+            "close": 0.2414861316187962,
+            "volume": 127164.32801263293
+          },
+          {
+            "time": 1796202000,
+            "open": 0.2414861316187962,
+            "high": 0.2414861316187962,
+            "low": 0.23859971356709292,
+            "close": 0.23894692800125375,
+            "volume": 24701.873448468537
+          },
+          {
+            "time": 1796205600,
+            "open": 0.23894692800125375,
+            "high": 0.23981622148982992,
+            "low": 0.23713660181634383,
+            "close": 0.2396221121917714,
+            "volume": 25387.76833250398
+          },
+          {
+            "time": 1796209200,
+            "open": 0.2396221121917714,
+            "high": 0.24243688811249856,
+            "low": 0.2396221121917714,
+            "close": 0.2421643218292645,
+            "volume": 74078.97236209767
+          },
+          {
+            "time": 1796212800,
+            "open": 0.2421643218292645,
+            "high": 0.2421643218292645,
+            "low": 0.2397966156408827,
+            "close": 0.2419967421116837,
+            "volume": 49593.38582461945
+          },
+          {
+            "time": 1796216400,
+            "open": 0.2419967421116837,
+            "high": 0.2419967421116837,
+            "low": 0.24133513310749166,
+            "close": 0.24133513310749166,
+            "volume": 0.000042233648293811036
+          },
+          {
+            "time": 1796220000,
+            "open": 0.24133513310749166,
+            "high": 0.2440292683600462,
+            "low": 0.2409116001367319,
+            "close": 0.2440284855351777,
+            "volume": 25230.271283795148
+          },
+          {
+            "time": 1796223600,
+            "open": 0.2440284855351777,
+            "high": 0.2440284855351777,
+            "low": 0.24204635294799753,
+            "close": 0.24204635294799753,
+            "volume": 24605.427886199817
+          }
+        ]
+      },
+      "sources": [
+        {
+          "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+          "timestamp": "2026-12-02T15:07:49.748Z",
+          "latencyMs": 866,
+          "mode": "LIVE_PUBLIC",
+          "status": "HTTP 200"
+        },
+        {
+          "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg/ohlcv/hour?aggregate=1&limit=60&currency=usd&token=base",
+          "timestamp": "2026-12-02T15:08:06.451Z",
+          "latencyMs": 688,
+          "mode": "LIVE_PUBLIC",
+          "status": "HTTP 200"
+        }
+      ]
+    }
+  }
+}
